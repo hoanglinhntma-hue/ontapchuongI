@@ -1,0 +1,2879 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Toán 12 · Chương I · Bài tập cuối Chương I (Trang 42–44) · Pro LMS v2.1</title>
+  <script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+      ignoreHtmlClass: 'no-mathjax'
+    },
+    chtml: { scale: 1 },
+    startup: { typeset: true }
+  };
+  </script>
+  <script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --bg-950: #f1f5f9;
+      --bg-900: #e2e8f0;
+      --bg-850: #ffffff;
+      --bg-800: #f8fafc;
+      --bg-700: #e2e8f0;
+      --sky-300: #0369a1;
+      --sky-400: #0284c7;
+      --sky-500: #0ea5e9;
+      --sky-600: #0369a1;
+      --teal-600: #0d9488;
+      --orange-600: #ea580c;
+      --orange-bg: #fff7ed;
+      --orange-bd: #fdba74;
+      --gold-600: #b45309;
+      --gold-bg: #fefce8;
+      --gold-bd: #fde047;
+      --kn-blue-bg: #f0f9ff;
+      --kn-blue-bd: #7dd3fc;
+      --emerald-300: #047857;
+      --emerald-400: #059669;
+      --emerald-bg: #ecfdf5;
+      --emerald-bd: #6ee7b7;
+      --violet-600: #6d28d9;
+      --violet-bg: #f5f3ff;
+      --violet-bd: #c4b5fd;
+      --rose-300: #be123c;
+      --rose-400: #e11d48;
+      --rose-bg: #fff1f2;
+      --rose-bd: #fda4af;
+      --text-main: #1e293b;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --border-soft: rgba(15, 23, 42, 0.09);
+      --border-sky: rgba(3, 105, 161, 0.2);
+      --card-bg: #ffffff;
+      --card-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+      --topbar-bg: rgba(255, 255, 255, 0.92);
+      --sidebar-bg: #ffffff;
+      --sidebar-hover: #f1f5f9;
+      --sidebar-active: #e0f2fe;
+      --surface-inset: #f8fbff;
+      --heading-ink: #0f172a;
+      --badge-bg: #e0f2fe;
+      --badge-ink: #0369a1;
+      --badge-alt-bg: #ccfbf1;
+      --badge-alt-ink: #0f766e;
+      --sidebar-w: 284px;
+    }
+
+    body.dark-theme {
+      --bg-950: #060a14;
+      --bg-900: #0b1120;
+      --bg-850: #0f172a;
+      --bg-800: #131c31;
+      --bg-700: #1e293b;
+      --sky-300: #7dd3fc;
+      --sky-400: #38bdf8;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --teal-600: #14b8a6;
+      --orange-600: #fb923c;
+      --orange-bg: rgba(234, 88, 12, 0.13);
+      --orange-bd: rgba(251, 146, 60, 0.35);
+      --gold-600: #fcd34d;
+      --gold-bg: rgba(234, 179, 8, 0.12);
+      --gold-bd: rgba(250, 204, 21, 0.32);
+      --kn-blue-bg: rgba(14, 165, 233, 0.13);
+      --kn-blue-bd: rgba(56, 189, 248, 0.32);
+      --emerald-300: #6ee7b7;
+      --emerald-400: #34d399;
+      --emerald-bg: rgba(16, 185, 129, 0.13);
+      --emerald-bd: rgba(52, 211, 153, 0.32);
+      --violet-600: #c4b5fd;
+      --violet-bg: rgba(124, 58, 237, 0.15);
+      --violet-bd: rgba(167, 139, 250, 0.35);
+      --rose-300: #fda4af;
+      --rose-400: #fb7185;
+      --rose-bg: rgba(225, 29, 72, 0.13);
+      --rose-bd: rgba(251, 113, 133, 0.35);
+      --text-main: #e2e8f0;
+      --text-sub: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-soft: rgba(148, 163, 184, 0.14);
+      --border-sky: rgba(56, 189, 248, 0.22);
+      --card-bg: #0f172a;
+      --card-shadow: 0 6px 24px rgba(0, 0, 0, 0.42);
+      --topbar-bg: rgba(11, 17, 32, 0.9);
+      --sidebar-bg: #0b1120;
+      --sidebar-hover: rgba(30, 41, 59, 0.72);
+      --sidebar-active: rgba(14, 165, 233, 0.18);
+      --surface-inset: #090f1d;
+      --heading-ink: #f8fafc;
+      --badge-bg: rgba(14, 165, 233, 0.16);
+      --badge-ink: #7dd3fc;
+      --badge-alt-bg: rgba(20, 184, 166, 0.16);
+      --badge-alt-ink: #5eead4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background-color: var(--bg-950);
+      color: var(--text-main);
+      font-family: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+      line-height: 1.58;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+    .hidden { display: none !important; }
+
+    .app-shell { display: flex; min-height: 100vh; width: 100%; }
+
+    .lms-sidebar {
+      width: var(--sidebar-w);
+      flex-shrink: 0;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      background: var(--sidebar-bg);
+      border-right: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      z-index: 50;
+      transition: width 0.22s ease, transform 0.24s ease;
+    }
+    body.sidebar-collapsed .lms-sidebar { width: 74px; }
+
+    .sb-top {
+      padding: 14px 14px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .sb-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-badge {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: linear-gradient(135deg, #0284c7, #0d9488);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 13px; color: #fff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28); flex-shrink: 0;
+    }
+    .sb-brand-txt { min-width: 0; }
+    .sb-brand-title { font-size: 13.5px; font-weight: 800; color: var(--heading-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sb-brand-sub { font-size: 11px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sb-collapse-btn {
+      width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border-soft);
+      background: var(--bg-800); color: var(--text-sub);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 13px; flex-shrink: 0; transition: all 0.15s ease;
+    }
+    .sb-collapse-btn:hover { border-color: var(--sky-400); color: var(--sky-400); }
+
+    body.sidebar-collapsed .sb-brand-txt,
+    body.sidebar-collapsed .sb-progress-card,
+    body.sidebar-collapsed .sb-group-title,
+    body.sidebar-collapsed .sb-nav-label,
+    body.sidebar-collapsed .sb-nav-meta,
+    body.sidebar-collapsed .sb-foot-full { display: none; }
+    body.sidebar-collapsed .sb-top { justify-content: center; padding: 14px 8px; flex-direction: column; gap: 8px; }
+    body.sidebar-collapsed .sb-nav-btn { justify-content: center; padding: 10px 0; }
+    body.sidebar-collapsed .sb-nav-btn::before { left: 2px; }
+    body.sidebar-collapsed .sb-foot-mini { display: flex; }
+
+    .sb-progress-card {
+      margin: 12px 12px 6px; padding: 12px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--kn-blue-bg), var(--surface-inset));
+      border: 1px solid var(--kn-blue-bd);
+    }
+    .sb-prog-head { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; font-weight: 700; color: var(--sky-300); margin-bottom: 6px; }
+    .sb-prog-track { height: 7px; border-radius: 999px; background: var(--bg-900); overflow: hidden; }
+    .sb-prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #0284c7, #0d9488); border-radius: 999px; transition: width 0.35s ease; }
+    .sb-stats-row { display: flex; gap: 6px; margin-top: 9px; }
+    .sb-stat-pill {
+      flex: 1; padding: 4px 7px; border-radius: 8px;
+      background: var(--card-bg); border: 1px solid var(--border-soft);
+      font-size: 11px; font-weight: 700; color: var(--text-sub);
+      display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap;
+    }
+
+    .sb-scroll { flex: 1; overflow-y: auto; padding: 6px 10px 12px; }
+    .sb-group-title { font-size: 10.5px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--text-muted); padding: 12px 10px 5px; }
+    .sb-nav-btn {
+      position: relative; width: 100%; border: 0; background: transparent; color: var(--text-sub);
+      font: inherit; font-size: 13px; font-weight: 600; padding: 9px 10px 9px 12px;
+      border-radius: 10px; display: flex; align-items: center; gap: 10px; cursor: pointer;
+      text-align: left; margin-bottom: 2px; transition: background 0.15s ease, color 0.15s ease;
+    }
+    .sb-nav-btn:hover { background: var(--sidebar-hover); color: var(--heading-ink); }
+    .sb-nav-btn.active { background: var(--sidebar-active); color: var(--sky-300); font-weight: 700; }
+    .sb-nav-btn.active::before {
+      content: ""; position: absolute; left: 0; top: 7px; bottom: 7px;
+      width: 3.5px; border-radius: 0 4px 4px 0; background: var(--sky-500);
+    }
+    .sb-nav-ico { font-size: 15px; width: 20px; text-align: center; flex-shrink: 0; }
+    .sb-nav-label { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sb-nav-meta { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .sb-chip { font-size: 10.5px; font-weight: 700; padding: 1.5px 6px; border-radius: 999px; background: var(--bg-900); color: var(--text-sub); }
+    .sb-chip.done { background: var(--emerald-bg); color: var(--emerald-300); border: 1px solid var(--emerald-bd); }
+    .sb-check { width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 10.5px; font-weight: 900; background: var(--emerald-400); color: #fff; }
+
+    .sb-footer { border-top: 1px solid var(--border-soft); padding: 10px 12px 12px; background: var(--sidebar-bg); display: flex; flex-direction: column; gap: 7px; }
+    .sb-util-row { display: flex; gap: 6px; }
+    .pill-group { flex: 1; display: flex; align-items: center; gap: 2px; background: var(--bg-800); padding: 3px; border-radius: 9px; border: 1px solid var(--border-soft); }
+    .pill-group button { flex: 1; border: 0; border-radius: 7px; padding: 5px 6px; font: inherit; font-size: 11.5px; font-weight: 700; cursor: pointer; background: transparent; color: var(--text-muted); transition: all 0.15s ease; }
+    .pill-group button.active { background: var(--sky-600); color: #fff; }
+    .sb-foot-mini { display: none; flex-direction: column; align-items: center; gap: 6px; }
+    .sb-mini-btn { width: 40px; height: 36px; border-radius: 9px; border: 1px solid var(--border-soft); background: var(--bg-800); color: var(--text-main); cursor: pointer; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+    .sb-mini-btn:hover { border-color: var(--sky-400); }
+
+    .sidebar-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); backdrop-filter: blur(2px); z-index: 45; }
+
+    .workspace { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .main-topbar {
+      position: sticky; top: 0; z-index: 35; height: 58px;
+      background: var(--topbar-bg); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft); padding: 0 22px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .mobile-menu-btn { display: none; width: 36px; height: 36px; border-radius: 9px; border: 1px solid var(--border-soft); background: var(--card-bg); color: var(--heading-ink); font-size: 17px; cursor: pointer; align-items: center; justify-content: center; flex-shrink: 0; }
+    .breadcrumb { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .breadcrumb b { color: var(--heading-ink); font-weight: 700; }
+    .topbar-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    .main-content { flex: 1; width: 100%; max-width: 1120px; margin: 0 auto; padding: 20px 24px 44px; display: flex; flex-direction: column; gap: 16px; }
+
+    .glass-card { background: var(--card-bg); border: 1px solid var(--border-soft); box-shadow: var(--card-shadow); border-radius: 16px; }
+    .btn {
+      border: 0; border-radius: 10px; padding: 8px 14px;
+      font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+      transition: all 0.16s ease; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .btn:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--sky-400); outline-offset: 2px; }
+    .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 8px; }
+    .btn-primary { background: var(--sky-600); color: #fff; }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-grad { background: linear-gradient(90deg, #0284c7, #0d9488); color: #fff; }
+    .btn-grad:hover { filter: brightness(1.06); }
+    .btn-dark { background: var(--bg-800); color: var(--text-sub); border: 1px solid var(--border-soft); }
+    .btn-dark:hover { color: var(--heading-ink); border-color: var(--sky-400); }
+    .btn-soft { background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd); }
+    .btn-soft:hover { filter: brightness(0.97); }
+    .btn-pdf { background: linear-gradient(90deg, #059669, #0284c7); color: #fff; }
+    .btn-danger-soft { background: var(--rose-bg); color: var(--rose-300); border: 1px solid var(--rose-bd); }
+
+    #mjNotice, #ttsNotice { display: none; padding: 9px 14px; border-radius: 10px; background: var(--orange-bg); border: 1px solid var(--orange-bd); color: var(--orange-600); font-size: 13px; }
+
+    .lesson-hero { padding: 18px 22px; border-top: 4px solid var(--sky-600); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 6px; }
+    .badge { padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700; background: var(--badge-bg); color: var(--badge-ink); border: 1px solid var(--kn-blue-bd); }
+    .badge-alt { background: var(--badge-alt-bg); color: var(--badge-alt-ink); border-color: var(--emerald-bd); }
+    .lesson-h1 { font-size: 21px; font-weight: 800; color: var(--heading-ink); }
+    .lesson-goal { font-size: 13.5px; color: var(--text-sub); margin-top: 4px; }
+    .view-stack { display: flex; flex-direction: column; gap: 14px; }
+
+    /* VIDEO */
+    .video-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+
+    /* SGK & THEORY */
+    .sgk-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .sgk-step-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .sgk-pill { padding: 4px 10px; border-radius: 8px; font-size: 11px; font-weight: 800; text-transform: uppercase; }
+    .pill-warm { background: var(--orange-bg); color: var(--orange-600); border: 1px solid var(--orange-bd); }
+    .pill-sec { background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd); }
+    .pill-trap { background: var(--rose-bg); color: var(--rose-300); border: 1px solid var(--rose-bd); }
+
+    .sgk-box { border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.68; background: var(--surface-inset); border: 1px solid var(--border-soft); }
+    .sgk-box.warm-box { background: var(--orange-bg); border: 1px solid var(--orange-bd); border-left: 5px solid var(--orange-600); }
+    .sgk-box.key-rule { background: var(--kn-blue-bg); border: 1.5px solid var(--kn-blue-bd); border-left: 5px solid var(--sky-600); }
+    .sgk-box.note-box { background: var(--violet-bg); border: 1px solid var(--violet-bd); border-left: 5px solid var(--violet-600); }
+    .sgk-box.prac-box { background: var(--emerald-bg); border: 1px solid var(--emerald-bd); border-left: 5px solid var(--emerald-400); }
+    .sgk-box.trap-box { background: var(--rose-bg); border: 1px solid var(--rose-bd); border-left: 5px solid var(--rose-400); }
+    .sgk-box-title { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 6px; }
+    .sgk-box.warm-box .sgk-box-title { color: var(--orange-600); }
+    .sgk-box.key-rule .sgk-box-title { color: var(--sky-300); }
+    .sgk-box.note-box .sgk-box-title { color: var(--violet-600); }
+    .sgk-box.prac-box .sgk-box-title { color: var(--emerald-300); }
+    .sgk-box.trap-box .sgk-box-title { color: var(--rose-300); }
+    .sgk-reveal { margin-top: 10px; padding: 11px 13px; border-radius: 10px; background: var(--card-bg); border: 1px dashed var(--sky-400); font-size: 13.5px; color: var(--text-main); }
+
+    .theory-card { padding: 18px 20px; border-left: 5px solid var(--sky-600); }
+    .theory-card h3 { font-size: 16px; font-weight: 800; color: var(--sky-300); margin-bottom: 8px; }
+    .formula-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
+    .formula-table th, .formula-table td { border: 1px solid var(--border-sky); padding: 9px 11px; text-align: left; }
+    .formula-table th { background: var(--kn-blue-bg); color: var(--sky-300); font-weight: 800; }
+
+    .bug-step-btn {
+      width: 100%; text-align: left; padding: 10px 13px; border-radius: 10px;
+      border: 1.5px solid var(--border-soft); background: var(--card-bg);
+      color: var(--text-main); font: inherit; font-size: 13.5px; cursor: pointer;
+      margin-top: 7px; transition: all 0.15s ease;
+    }
+    .bug-step-btn:hover { border-color: var(--sky-400); background: var(--kn-blue-bg); }
+    .bug-step-btn.ok { border-color: var(--emerald-400); background: var(--emerald-bg); color: var(--emerald-300); font-weight: 700; }
+    .bug-step-btn.bad { border-color: var(--rose-400); background: var(--rose-bg); color: var(--rose-300); }
+
+    /* SIM + MISSIONS */
+    .sim-card { padding: 18px 20px; }
+    .sim-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .sim-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(295px, 1fr); gap: 16px; align-items: start; }
+    .stage-wrap { position: relative; height: 470px; width: 100%; background: var(--surface-inset); border: 1.5px solid var(--border-sky); border-radius: 14px; overflow: hidden; }
+    .stage-wrap canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .sim-panel { display: flex; flex-direction: column; gap: 10px; }
+    .ctrl-box { background: var(--surface-inset); border: 1px solid var(--border-sky); border-radius: 12px; padding: 10px 12px; }
+    .ctrl-label { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--text-sub); margin-bottom: 4px; }
+    .ctrl-label b { color: var(--sky-300); font-variant-numeric: tabular-nums; }
+    .ctrl-box input[type="range"] { width: 100%; accent-color: var(--sky-600); cursor: pointer; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .readout-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .readout-item { background: var(--kn-blue-bg); border: 1px solid var(--kn-blue-bd); border-radius: 10px; padding: 8px 10px; }
+    .readout-item small { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 2px; }
+    .readout-item b { font-size: 13px; color: var(--heading-ink); font-variant-numeric: tabular-nums; }
+    .sim-note { background: var(--emerald-bg); border: 1px solid var(--emerald-bd); border-radius: 10px; padding: 9px 11px; font-size: 12.5px; color: var(--emerald-300); }
+
+    .missions-box { margin-top: 14px; padding: 14px 16px; border-radius: 14px; background: var(--gold-bg); border: 1px solid var(--gold-bd); }
+    .mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+    .mission-item { padding: 11px 12px; border-radius: 11px; background: var(--card-bg); border: 1.5px solid var(--border-soft); font-size: 12.5px; line-height: 1.5; transition: all 0.2s ease; }
+    .mission-item.done { border-color: var(--emerald-400); background: var(--emerald-bg); }
+    .mission-status { font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--gold-600); margin-bottom: 4px; }
+    .mission-item.done .mission-status { color: var(--emerald-300); }
+
+    /* EXAMPLES, DRILL, PRACTICE, VOCAB */
+    .ex-card { padding: 18px 20px; }
+    .ex-title { font-size: 15px; font-weight: 800; color: var(--emerald-300); margin-bottom: 6px; }
+    .ex-prob { font-size: 14.5px; color: var(--heading-ink); margin-bottom: 10px; }
+    .hint-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+    .hint-box { margin-top: 9px; padding: 10px 13px; border-radius: 10px; background: var(--gold-bg); border: 1px solid var(--gold-bd); font-size: 13.5px; color: var(--text-main); }
+    .ex-sol { margin-top: 9px; background: var(--surface-inset); border-left: 4px solid var(--emerald-400); border-radius: 10px; padding: 12px 14px; font-size: 14px; color: var(--text-main); line-height: 1.7; }
+
+    .drill-card { padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; }
+    .drill-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .drill-stats { display: flex; gap: 8px; flex-wrap: wrap; }
+    .drill-stat { padding: 5px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 700; background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd); }
+
+    .q-card { padding: 18px 20px; }
+    .q-prompt { font-size: 15px; color: var(--heading-ink); font-weight: 600; margin-bottom: 12px; }
+    .opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .opt-btn { text-align: left; padding: 11px 13px; border-radius: 11px; background: var(--surface-inset); border: 1.5px solid var(--border-sky); color: var(--text-main); font: inherit; font-size: 14px; cursor: pointer; }
+    .opt-btn:hover { border-color: var(--sky-400); background: var(--kn-blue-bg); }
+    .opt-btn.selected { border-color: var(--sky-600); background: var(--kn-blue-bg); color: var(--sky-300); font-weight: 700; }
+    .opt-btn.correct { border-color: var(--emerald-400); background: var(--emerald-bg); color: var(--emerald-300); font-weight: 700; }
+    .opt-btn.wrong { border-color: var(--rose-400); background: var(--rose-bg); color: var(--rose-300); }
+
+    .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 12px; }
+    .vocab-card { padding: 16px 18px; display: flex; flex-direction: column; gap: 7px; }
+    .vocab-en { font-size: 16px; font-weight: 800; color: var(--sky-400); }
+    .vocab-ipa { font-size: 13px; color: var(--text-muted); font-family: ui-monospace, monospace; }
+    .vocab-vi { font-size: 14.5px; font-weight: 700; color: var(--heading-ink); margin-top: 2px; }
+    .vocab-def { font-size: 13px; color: var(--text-sub); line-height: 1.52; }
+    .tts-btns { display: flex; gap: 6px; margin-top: auto; padding-top: 4px; }
+
+    /* EXAM */
+    .timer-display { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--sky-300); background: var(--kn-blue-bg); border: 1.5px solid var(--kn-blue-bd); padding: 6px 14px; border-radius: 10px; }
+    .score-banner { padding: 16px 20px; background: var(--emerald-bg); border: 1.5px solid var(--emerald-bd); border-radius: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .tf-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 10px; background: var(--surface-inset); border: 1px solid var(--border-sky); margin-top: 8px; }
+    .tf-row.ok { border-color: var(--emerald-400); background: var(--emerald-bg); }
+    .tf-row.bad { border-color: var(--rose-400); background: var(--rose-bg); }
+    .tf-btn { padding: 5px 11px; border-radius: 8px; border: 1.5px solid var(--border-sky); background: var(--card-bg); color: var(--text-sub); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .tf-btn.sel { background: var(--sky-600); color: #fff; border-color: var(--sky-600); }
+    .sa-input { width: 180px; padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--border-sky); background: var(--surface-inset); color: var(--heading-ink); font: inherit; font-size: 15px; font-weight: 700; }
+
+    /* MODALS */
+    .modal-overlay { position: fixed; inset: 0; z-index: 100; background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(4px); display: flex; flex-direction: column; align-items: center; padding: 18px; overflow-y: auto; }
+    .pdf-modal-bar { width: 100%; max-width: 820px; background: #0f172a; color: #f8fafc; padding: 12px 16px; border-radius: 14px 14px 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .pdf-tip { width: 100%; max-width: 820px; background: #fefce8; color: #854d0e; border-left: 4px solid #eab308; padding: 8px 14px; font-size: 12.5px; }
+    #printSheet { width: 100%; max-width: 820px; background: #ffffff; color: #0f172a; padding: 26px 32px; border-radius: 0 0 14px 14px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35); font-size: 13.5px; line-height: 1.6; }
+    #printSheet h1 { font-size: 18px; color: #0369a1; border-bottom: 2px solid #0284c7; padding-bottom: 6px; margin-bottom: 12px; }
+    #printSheet h2 { font-size: 14.5px; color: #0f766e; margin: 14px 0 6px; }
+    #printSheet table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 13px; }
+    #printSheet th, #printSheet td { border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; }
+    #printSheet th { background: #f0f9ff; color: #0369a1; }
+
+    .confirm-box { margin: auto; width: 100%; max-width: 400px; background: var(--card-bg); color: var(--text-main); border: 1px solid var(--border-sky); border-radius: 16px; padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+
+    @media print {
+      body { background: #ffffff !important; color: #0f172a !important; }
+      .app-shell, .pdf-modal-bar, .pdf-tip, #resetModal { display: none !important; }
+      .modal-overlay { position: static !important; background: #fff !important; padding: 0 !important; display: block !important; overflow: visible !important; }
+      #printSheet { max-width: 100% !important; box-shadow: none !important; border-radius: 0 !important; padding: 10px 14px !important; }
+    }
+
+    @media (max-width: 980px) {
+      .lms-sidebar { position: fixed; left: 0; top: 0; bottom: 0; transform: translateX(-100%); width: 284px !important; }
+      body.mobile-nav-open .lms-sidebar { transform: translateX(0); }
+      .mobile-menu-btn { display: flex; }
+      .sb-collapse-btn { display: none; }
+      .sim-grid, .opt-grid, .mission-grid { grid-template-columns: 1fr; }
+      .main-content { padding: 16px 14px 36px; }
+    }
+
+    /* Pro LMS v2.1: Topbar VI/EN & Multi-Video Manager */
+    .topbar-lang { display:inline-flex; align-items:center; gap:2px; background:var(--surface-inset); border:1px solid var(--border-sky); border-radius:10px; padding:3px; flex-shrink:0; }
+    .topbar-lang button { border:0; background:transparent; color:var(--text-muted); font:inherit; font-size:12px; font-weight:800; padding:4px 9px; border-radius:7px; cursor:pointer; transition:all 0.15s; white-space:nowrap; }
+    .topbar-lang button.active { background:var(--sky-600); color:#fff; }
+    .v21-video-grid { display:grid; grid-template-columns:minmax(0, 1.65fr) minmax(260px, 1fr); gap:14px; align-items:start; margin-top:4px; }
+    @media (max-width: 860px) { .v21-video-grid { grid-template-columns:1fr; } }
+    .v21-video-stage { position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:linear-gradient(135deg, #0f172a, #1e293b); border:1px solid var(--border-sky); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:18px; color:#f8fafc; }
+    .v21-video-stage iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+    .v21-placeholder-ico { width:56px; height:40px; border-radius:12px; background:#ef4444; color:#fff; display:flex; align-items:center; justify-content:center; font-size:20px; margin-bottom:10px; box-shadow:0 8px 20px rgba(239,68,68,0.35); }
+    .v21-chapter-panel { background:var(--surface-inset); border:1px solid var(--border-soft); border-radius:14px; padding:12px; }
+    .vid-add-form { display:flex; flex-direction:column; gap:7px; margin-bottom:10px; padding-bottom:10px; border-bottom:1px solid var(--border-soft); }
+    .vid-inp { width:100%; padding:8px 10px; border-radius:8px; border:1px solid var(--border-sky); background:var(--card-bg); color:var(--heading-ink); font:inherit; font-size:12.5px; box-sizing:border-box; }
+    .vid-add-btn { width:100%; padding:8px 12px; border:0; border-radius:9px; background:linear-gradient(135deg, #0284c7, #0d9488); color:#fff; font:inherit; font-size:12.5px; font-weight:800; cursor:pointer; transition:opacity 0.15s; }
+    .vid-add-btn:hover { opacity:0.92; }
+    .vid-export-btn { padding:7px 13px; border:0; border-radius:9px; background:#059669; color:#fff; font:inherit; font-size:12px; font-weight:700; cursor:pointer; }
+    .vid-export-btn:hover { opacity:0.92; }
+    .vid-item { display:flex; align-items:center; justify-content:space-between; gap:6px; padding:8px 10px; border-radius:9px; border:1px solid var(--border-soft); background:var(--card-bg); cursor:pointer; transition:all 0.15s; font-size:12.5px; color:var(--text-main); }
+    .vid-item:hover { border-color:var(--sky-400); }
+    .vid-item.active { background:var(--kn-blue-bg); border-color:var(--sky-600); color:var(--sky-300); font-weight:700; }
+    .vid-del { border:0; background:transparent; color:#e11d48; cursor:pointer; font-weight:800; padding:2px 6px; border-radius:6px; flex-shrink:0; }
+    .vid-del:hover { background:rgba(225,29,72,0.12); }
+
+    button, input, select, textarea { font-family: 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+  </style>
+</head>
+<body>
+  <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+  <div class="app-shell">
+    <!-- SIDEBAR PRO LMS -->
+    <aside class="lms-sidebar" aria-label="Menu điều hướng bài học">
+      <div class="sb-top">
+        <div class="sb-brand">
+          <div class="brand-badge">C1</div>
+          <div class="sb-brand-txt">
+            <div class="sb-brand-title" id="sbBrandTitle">Toán 12 · KNTT</div>
+            <div class="sb-brand-sub" id="sbBrandSub">Cuối Chương I (Tr. 42–44)</div>
+          </div>
+        </div>
+        <button id="btnCollapseSidebar" class="sb-collapse-btn" type="button" title="Thu gọn / Mở rộng menu">«</button>
+      </div>
+
+      <div class="sb-progress-card">
+        <div class="sb-prog-head">
+          <span id="lblProgress">Tiến độ tự học</span>
+          <span id="progPercent">0%</span>
+        </div>
+        <div class="sb-prog-track"><div id="progFill" class="sb-prog-fill" style="width: 0%;"></div></div>
+        <div class="sb-stats-row">
+          <div class="sb-stat-pill" title="Chuỗi trả lời đúng liên tiếp">🔥 <span id="statStreak">0</span></div>
+          <div class="sb-stat-pill" title="Điểm Đề ôn tập cao nhất">🏆 <span id="statBest">—/10</span></div>
+        </div>
+      </div>
+
+      <nav class="sb-scroll">
+        <div class="sb-group-title" id="grpLearn">HỌC &amp; KHÁM PHÁ</div>
+        <button class="sb-nav-btn active" data-view="video" type="button">
+          <span class="sb-nav-ico">🎬</span>
+          <span class="sb-nav-label" data-i18n="nav_video">Video bài giảng</span>
+          <span class="sb-nav-meta" id="meta-video"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="sgk" type="button">
+          <span class="sb-nav-ico">📘</span>
+          <span class="sb-nav-label" data-i18n="nav_sgk">Nội dung SGK</span>
+          <span class="sb-nav-meta" id="meta-sgk"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="theory" type="button">
+          <span class="sb-nav-ico">📖</span>
+          <span class="sb-nav-label" data-i18n="nav_theory">Tóm tắt &amp; Bẫy thi</span>
+          <span class="sb-nav-meta" id="meta-theory"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="sim" type="button">
+          <span class="sb-nav-ico">🎛️</span>
+          <span class="sb-nav-label" data-i18n="nav_sim">Mô phỏng &amp; Nhiệm vụ</span>
+          <span class="sb-nav-meta" id="meta-sim"><span class="sb-chip">0/3</span></span>
+        </button>
+
+        <div class="sb-group-title" id="grpSkill">RÈN KĨ NĂNG</div>
+        <button class="sb-nav-btn" data-view="examples" type="button">
+          <span class="sb-nav-ico">💡</span>
+          <span class="sb-nav-label" data-i18n="nav_examples">Ví dụ (Gợi ý từng bước)</span>
+          <span class="sb-nav-meta" id="meta-examples"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="drill" type="button">
+          <span class="sb-nav-ico">⚡</span>
+          <span class="sb-nav-label" data-i18n="nav_drill">Luyện phản xạ nhanh</span>
+          <span class="sb-nav-meta" id="meta-drill"><span class="sb-chip">0/3</span></span>
+        </button>
+        <button class="sb-nav-btn" data-view="practice" type="button">
+          <span class="sb-nav-ico">✍️</span>
+          <span class="sb-nav-label" data-i18n="nav_practice">Bài tập rèn luyện</span>
+          <span class="sb-nav-meta" id="meta-practice"><span class="sb-chip">0/6</span></span>
+        </button>
+        <button class="sb-nav-btn" data-view="vocab" type="button">
+          <span class="sb-nav-ico">🔊</span>
+          <span class="sb-nav-label" data-i18n="nav_vocab">Từ vựng VI–EN</span>
+          <span class="sb-nav-meta" id="meta-vocab"></span>
+        </button>
+
+        <div class="sb-group-title" id="grpEval">ĐÁNH GIÁ</div>
+        <button class="sb-nav-btn" data-view="exam" type="button">
+          <span class="sb-nav-ico">📝</span>
+          <span class="sb-nav-label" data-i18n="nav_exam">Đề ôn tập 25 phút</span>
+          <span class="sb-nav-meta" id="meta-exam"></span>
+        </button>
+      </nav>
+
+      <div class="sb-footer">
+        <div class="sb-foot-full" style="display:flex; flex-direction:column; gap:7px;">
+          <div class="sb-util-row">
+            <div class="pill-group" role="group" aria-label="Giao diện sáng tối">
+              <button id="btnLight" class="active" type="button">☀️ Sáng</button>
+              <button id="btnDark" type="button">🌙 Tối</button>
+            </div>
+          </div>
+          <button id="btnExportPdf" class="btn btn-pdf btn-sm" style="width:100%;" type="button">📄 Xuất phiếu PDF (A4)</button>
+          <button id="btnAskResetProg" class="btn btn-dark btn-sm" style="width:100%;" type="button">↺ Đặt lại tiến độ học</button>
+        </div>
+        <div class="sb-foot-mini">
+          <button id="btnMiniTheme" class="sb-mini-btn" type="button" title="Đổi Sáng / Tối">🌓</button>
+          <button id="btnMiniPdf" class="sb-mini-btn" type="button" title="Xuất phiếu PDF A4">📄</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="workspace">
+      <header class="main-topbar">
+        <div class="topbar-left">
+          <button id="btnMobileMenu" class="mobile-menu-btn" type="button" aria-label="Mở menu bài học">☰</button>
+          <div class="breadcrumb">
+            <span id="bcPrefix">Toán 12 · Chương I · Ôn tập cuối chương</span>
+            <span>/</span>
+            <b id="bcCurrent">Video bài giảng</b>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-lang" role="group" aria-label="Chuyển ngôn ngữ Việt - Anh">
+            <button id="btnVI" class="active" type="button">🇻🇳 VI</button>
+            <button id="btnEN" type="button">🇬🇧 EN</button>
+          </div>
+          <button id="btnPrevSection" class="btn btn-dark btn-sm" type="button" disabled="">← Trước</button>
+          <button id="btnNextSection" class="btn btn-primary btn-sm" type="button">Tiếp theo →</button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <div id="mjNotice">⚠️ MathJax chưa tải được (cần kết nối Internet để hiển thị đẹp công thức LaTeX).</div>
+        <div id="ttsNotice">⚠️ Trình duyệt hiện không hỗ trợ đọc giọng nói (Web Speech API).</div>
+
+        <section class="glass-card lesson-hero">
+          <div>
+            <div class="badges">
+              <span class="badge">TOÁN 12 TẬP 1 · KNTT</span>
+              <span class="badge badge-alt">BÀI TẬP CUỐI CHƯƠNG I · TRANG 42–44</span>
+            </div>
+            <h1 class="lesson-h1" id="h1TitleEl">Bài tập cuối Chương I: Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số</h1>
+            <p class="lesson-goal" id="heroGoalEl">Hệ thống hoá toàn bộ Chương I qua 17 bài tập SGK (1.30–1.46): đơn điệu, cực trị, GTLN–GTNN, đường tiệm cận, nhận diện đồ thị và các mô hình thực tiễn (thấu kính hội tụ, dân số, kéo dây điện ra đảo).</p>
+          </div>
+        </section>
+
+        <!-- VIEW 1: VIDEO BÀI GIẢNG -->
+        <section id="view-video" class="view-stack">
+          <article class="glass-card video-card">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; margin:0 0 4px;" id="videoTitleEl">🎬 Video bài giảng: Ôn tập &amp; Chữa Bài tập cuối Chương I</h2>
+                <p style="font-size:13px; opacity:0.82; margin:0;" id="videoSubEl">Dán thủ công link YouTube, Shorts, Live, Google Drive hoặc MP4 và cấu hình Link Google Apps Script ở mục Đề ôn tập, rồi bấm nút Tải file để gắn cứng cả hai đưa lên GitHub / Vercel.</p>
+              </div>
+              <div id="videoTeacherBar" style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+                <button id="btnExportHtmlWithVideo" class="vid-export-btn" type="button">💾 Tải file index.html (Gắn cứng Video &amp; Script)</button>
+              </div>
+            </div>
+
+            <div class="v21-video-grid">
+              <div id="videoStage" class="v21-video-stage"></div>
+
+              <div class="v21-chapter-panel">
+                <div style="font-size:12px; font-weight:800; text-transform:uppercase; color:var(--sky-400); margin-bottom:8px;" id="vidPanelHead">📺 Danh sách Video bài giảng (0)</div>
+                <div class="vid-add-form">
+                  <input id="inpVidTitle" class="vid-inp" type="text" placeholder="Tên video (vd: Phần 1 – Chữa trắc nghiệm 1.30–1.39)">
+                  <input id="inpVidUrl" class="vid-inp" type="text" placeholder="Dán link YouTube, Shorts, Live, Google Drive hoặc MP4...">
+                  <button id="btnAddVideo" class="vid-add-btn" type="button">➕ Thêm video</button>
+                  <div id="videoErrMsg" style="font-size:11.5px; color:#e11d48; min-height:14px;"></div>
+                </div>
+                <div id="videoPlaylist" style="display:flex; flex-direction:column; gap:6px; max-height:240px; overflow-y:auto;"></div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 2: NỘI DUNG SGK TRANG 42–44 -->
+        <section id="view-sgk" class="view-stack hidden">
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-sec">PHẦN A · TRẮC NGHIỆM (BÀI 1.30–1.39 · TR. 42–43)</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Hệ thống 10 câu trắc nghiệm tổng hợp cuối Chương I</h3>
+            </div>
+            <div class="sgk-box key-rule">
+              <div class="sgk-box-title">Đáp án &amp; Hướng dẫn nhanh (1.30 – 1.39)</div>
+              <p>
+                • <b>1.30 (B):</b> Nếu $f'(x) &gt; 0\;\forall x \in (a; b)$ thì $f$ đồng biến trên $(a; b)$ (câu A thiếu điều kiện $f'(x)=0$ tại hữu hạn điểm; C, D sai chiều đảo).<br>
+                • <b>1.31 (A):</b> $y = -x^3 + 3x^2 - 9x \Rightarrow y' = -3(x-1)^2 - 6 &lt; 0\;\forall x \in \mathbb{R}$ nên nghịch biến trên $\mathbb{R}$.<br>
+                • <b>1.32 (D):</b> Hàm bậc 1/1 $y = \dfrac{2x-1}{x+1}$ luôn đơn điệu trên từng khoảng xác định, không có cực trị.<br>
+                • <b>1.33 (C):</b> $y = x^2\ln x$ ($x&gt;0$) $\Rightarrow y' = x(2\ln x + 1) = 0 \Leftrightarrow x = e^{-1/2} \Rightarrow y_{\text{CT}} = -\dfrac{1}{2e}$.<br>
+                • <b>1.34 (B):</b> $y = (x-2)^2 e^x$ trên $[1;3]$ có $y' = x(x-2)e^x = 0 \Leftrightarrow x = 2 \in (1;3)$. $y(1)=e,\; y(2)=0,\; y(3)=e^3 \Rightarrow \max = e^3$.<br>
+                • <b>1.35 (B):</b> $\lim\limits_{x\to\pm\infty} f(x) = 2 \Rightarrow$ Tiệm cận ngang là $y = 2$.<br>
+                • <b>1.36 (D):</b> $y = \dfrac{x^2+2x-2}{x+2} = x - \dfrac{2}{x+2} \Rightarrow$ Tiệm cận xiên là $y = x$.<br>
+                • <b>1.37 (D sai):</b> Tại $x=1$, $\lim\limits_{x\to 1^-} f(x)=-1$ và $\lim\limits_{x\to 1^+} f(x)=7$ đều hữu hạn nên $x=1$ <b>không</b> là tiệm cận đứng.<br>
+                • <b>1.38 (B):</b> Hình 1.37 có TCĐ $x = -1$, TCN $y = 2$, cắt $Oy$ tại $(0; 1) \Rightarrow y = \dfrac{2x+1}{x+1}$.<br>
+                • <b>1.39 (D):</b> Hình 1.38 có TCĐ $x = -1$, TCX $y = x$, đạt CĐ tại $(-2; -3)$ và CT tại $(0; 1) \Rightarrow y = \dfrac{x^2+x+1}{x+1}$.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-sec">PHẦN B · TỰ LUẬN CƠ BẢN (BÀI 1.40–1.43 · TR. 43–44)</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Chiều biến thiên, GTLN–GTNN, Tiệm cận &amp; Khảo sát hàm số</h3>
+            </div>
+            <div class="sgk-box prac-box">
+              <div class="sgk-box-title">Bài 1.40 – 1.43 (SGK Trang 43–44)</div>
+              <p>
+                • <b>1.40:</b> a) $y=(x-1)^3$ đồng biến trên $\mathbb{R}$, không cực trị; b) $y=x^4-2x^2-1$ có CĐ $y(0)=-1$, CT $y(\pm 1)=-2$; c) $y=\dfrac{2x-1}{3x+1}$ đồng biến trên $(-\infty;-\frac{1}{3})$ và $(-\frac{1}{3};+\infty)$; d) $y=\dfrac{x^2+2x+2}{x+1}$ có CĐ $(-2;-2)$, CT $(0;2)$.<br>
+                • <b>1.41:</b> a) $y=\dfrac{2x+1}{3x-2}$ trên $[2;+\infty)$ nghịch biến, $\max = y(2) = \dfrac{5}{4}$, không có GTNN; b) $y=\sqrt{2-x^2}$ có $\max = \sqrt{2}$ (tại $x=0$), $\min = 0$ (tại $x=\pm\sqrt{2}$).<br>
+                • <b>1.42:</b> a) $y=\dfrac{3x-2}{x+1}$: TCĐ $x=-1$, TCN $y=3$; b) $y=\dfrac{x^2+2x-1}{2x-1}$: TCĐ $x=\dfrac{1}{2}$, TCX $y=\dfrac{1}{2}x + \dfrac{5}{4}$.<br>
+                • <b>1.43:</b> Khảo sát và vẽ đồ thị a) $y=-x^3+6x^2-9x+12$; b) $y=\dfrac{2x-1}{x+1}$; c) $y=\dfrac{x^2-2x}{x-1} = x - 1 - \dfrac{1}{x-1}$.
+              </p>
+              <button class="btn btn-soft btn-sm" style="margin-top:8px;" data-sgk-rev="rev-143" type="button">👁️ Xem chi tiết Bài 1.43c</button>
+              <div id="rev-143" class="sgk-reveal hidden">
+                • $y = \dfrac{x^2-2x}{x-1} = x - 1 - \dfrac{1}{x-1}$, TXĐ $\mathbb{R}\setminus\{1\}$.<br>
+                • $y' = 1 + \dfrac{1}{(x-1)^2} &gt; 0\;\forall x \ne 1 \Rightarrow$ đồng biến trên $(-\infty;1)$ và $(1;+\infty)$, không có cực trị.<br>
+                • TCĐ $x = 1$, TCX $y = x - 1$, tâm đối xứng $I(1; 0)$, cắt $Ox$ tại $(0;0)$ và $(2;0)$.
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-warm">PHẦN B · VẬN DỤNG THỰC TIỄN (BÀI 1.44–1.46 · TR. 44)</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Thấu kính hội tụ, Dân số &amp; Đường dây điện ra đảo</h3>
+            </div>
+            <div class="sgk-box warm-box">
+              <div class="sgk-box-title">3 Bài toán thực tiễn trọng tâm (Trang 44)</div>
+              <p>
+                • <b>Bài 1.44 (Thấu kính hội tụ · H.1.39):</b> Từ $\dfrac{1}{p} + \dfrac{1}{q} = \dfrac{1}{f} \Rightarrow q = g(p) = \dfrac{fp}{p - f}$ ($p &gt; f$). Khi $p \to +\infty$, $q \to f$ (vật ở rất xa, ảnh gần tiêu điểm); khi $p \to f^+$, $q \to +\infty$ (vật sát tiêu điểm, ảnh ra xa vô cùng).<br>
+                • <b>Bài 1.45 (Dân số):</b> $N(t) = 100e^{0{,}012t}$ ($0 \le t \le 50$). Năm 2030 ($t=7$): $\approx 108{,}763$ triệu; năm 2035 ($t=12$): $\approx 115{,}488$ triệu. Tốc độ tăng $N'(t) = 1{,}2e^{0{,}012t} = 1{,}6 \Leftrightarrow t \approx 23{,}97$ (năm $2047$).<br>
+                • <b>Bài 1.46 (Đường dây điện ra đảo · H.1.40):</b> Đặt $BM = x$ ($0 \le x \le 10$), $C(x) = 50\sqrt{x^2+16} + 30(10-x)$. Đạt chi phí nhỏ nhất $C_{\min} = 460$ triệu đồng khi $x = 3\text{ km}$ ($M$ cách $B$ là $3\text{ km}$).
+              </p>
+              <button class="btn btn-soft btn-sm" style="margin-top:8px;" data-sgk-rev="rev-146" type="button">👁️ Xem lời giải chuẩn Bài 1.46</button>
+              <div id="rev-146" class="sgk-reveal hidden">
+                • $CM = \sqrt{x^2 + 4^2} = \sqrt{x^2 + 16}$, $AM = 10 - x$.<br>
+                • $C(x) = 50\sqrt{x^2 + 16} + 30(10 - x)$, $C'(x) = \dfrac{50x}{\sqrt{x^2 + 16}} - 30 = 0 \Leftrightarrow 5x = 3\sqrt{x^2 + 16} \Leftrightarrow 16x^2 = 144 \Leftrightarrow x = 3$ (nhận).<br>
+                • $C(0) = 500$, $C(3) = 460$, $C(10) = 50\sqrt{116} \approx 538{,}52 \Rightarrow$ Chọn $BM = 3\text{ km}$.
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 3: TÓM TẮT & BẪY THI THPT -->
+        <section id="view-theory" class="view-stack hidden">
+          <article class="glass-card theory-card">
+            <h3>Bảng tổng kết 5 mảng kiến thức trọng tâm Chương I</h3>
+            <table class="formula-table">
+              <thead>
+                <tr>
+                  <th>Chuyên đề (Bài 1 → Bài 5)</th>
+                  <th>Công thức / Dấu hiệu cốt lõi</th>
+                  <th>Điều kiện cần kiểm tra</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>1. Đơn điệu &amp; Cực trị</b></td>
+                  <td>$f'(x)$ đổi dấu qua $x_0$: $(+) \to (-)$ là CĐ, $(-) \to (+)$ là CT</td>
+                  <td>$f'(x) \ge 0$ trên $(a;b)$ chỉ suy ra đồng biến nếu $=0$ tại hữu hạn điểm</td>
+                </tr>
+                <tr>
+                  <td><b>2. GTLN – GTNN</b></td>
+                  <td>Trên đoạn $[a;b]$: so sánh $f(a), f(b), f(x_i)$ với $x_i \in (a;b)$</td>
+                  <td>Hàm phải liên tục trên $[a;b]$; loại ngay nghiệm ngoài $(a;b)$</td>
+                </tr>
+                <tr>
+                  <td><b>3. Đường tiệm cận</b></td>
+                  <td>TCN $y=y_0$ ($\lim_{x\to\pm\infty} y=y_0$); TCĐ $x=x_0$; TCX $y=ax+b$</td>
+                  <td>TCĐ phải có ít nhất một giới hạn một bên bằng $\pm\infty$</td>
+                </tr>
+                <tr>
+                  <td><b>4. Khảo sát &amp; Đồ thị</b></td>
+                  <td>Bậc 3 (tâm đối xứng uốn); 1/1 (giao 2 TC); 2/1 (giao TCĐ &amp; TCX)</td>
+                  <td>Kiểm tra dấu hệ số $a$, giao $Oy$ $(0; y_0)$ và cực trị trước khi chọn hình</td>
+                </tr>
+                <tr>
+                  <td><b>5. Tối ưu thực tiễn</b></td>
+                  <td>Thiết lập hàm mục tiêu $f(x)$ trên miền thực tế $D$, giải $f'(x)=0$</td>
+                  <td>Đổi đúng đơn vị (km/m, triệu/nghìn) và đối chiếu đầu mút của $D$</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-trap">⚠️ CẢNH BÁO BẪY THI THPT</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">3 bẫy kinh điển toàn Chương I</h3>
+            </div>
+            <div class="sgk-box trap-box">
+              <div class="sgk-box-title">Bẫy 1 · Nhầm $f'(x) \ge 0\;\forall x \in (a; b)$ là hàm đồng biến (Câu 1.30)</div>
+              <p>Hàm hằng $f(x) = c$ có $f'(x) = 0 \ge 0$ trên mọi khoảng nhưng không đồng biến! Phải có điều kiện $f'(x) = 0$ tại chỉ một số hữu hạn điểm.</p>
+            </div>
+            <div class="sgk-box trap-box">
+              <div class="sgk-box-title">Bẫy 2 · Cứ thấy hai gạch đứng trên BBT là kết luận Tiệm cận đứng (Câu 1.37)</div>
+              <p>Tại $x = 1$ của Bài 1.37, có hai gạch đứng nhưng $\lim_{x\to 1^-} f(x) = -1$ và $\lim_{x\to 1^+} f(x) = 7$ đều là số hữu hạn nên $x=1$ KHÔNG phải tiệm cận đứng!</p>
+            </div>
+            <div class="sgk-box trap-box">
+              <div class="sgk-box-title">Bẫy 3 · Xác định nhầm dấu hệ số khi đọc đồ thị hàm phân thức (Câu 1.38, 1.39)</div>
+              <p>Với hàm 2/1 $y = \dfrac{x^2+x+1}{x+1}$, cần kiểm tra cả giao điểm với $Oy$ (thay $x=0$) lẫn tọa độ điểm cực đại/cực tiểu thay vì chỉ nhìn đường tiệm cận xiên.</p>
+            </div>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-warm">🕵️ THỬ THÁCH BẮT LỖI SAI</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Tìm bước giải SAI của bài toán Bài 1.37 &amp; Bài 1.46</h3>
+            </div>
+            <p style="font-size:14px; color:var(--text-sub);">Xét lời giải sau cho hàm số $y = \dfrac{x^2 - 1}{x - 1}$ khi tìm các đường tiệm cận. Hãy bấm vào <b>bước bị sai</b>:</p>
+            <div id="bugChallenge">
+              <button class="bug-step-btn" data-bug="0" type="button"><b>Bước 1:</b> Tập xác định của hàm số là $D = \mathbb{R} \setminus \{1\}$.</button>
+              <button class="bug-step-btn" data-bug="1" type="button"><b>Bước 2:</b> Vì mẫu số $x - 1 = 0 \Leftrightarrow x = 1$ nên đồ thị hàm số chắc chắn có tiệm cận đứng là $x = 1$.</button>
+              <button class="bug-step-btn" data-bug="2" type="button"><b>Bước 3:</b> Rút gọn với $x \ne 1$, ta được $y = x + 1$.</button>
+              <button class="bug-step-btn" data-bug="3" type="button"><b>Bước 4:</b> Suy ra $\lim_{x\to 1} y = 2$ (hữu hạn) nên đồ thị không có tiệm cận đứng.</button>
+            </div>
+            <div id="bugFeedback" class="sgk-reveal hidden"></div>
+          </article>
+        </section>
+
+        <!-- VIEW 4: MÔ PHỎNG CANVAS & 3 NHIỆM VỤ -->
+        <section id="view-sim" class="view-stack hidden">
+          <article class="glass-card sim-card">
+            <div class="sim-head">
+              <div>
+                <h3 style="font-size:16px; font-weight:800; color:var(--sky-300);">Phòng thí nghiệm Đồ thị &amp; Bài toán Thực tiễn Cuối Chương I</h3>
+                <p style="font-size:13px; color:var(--text-muted);">Chuyển đổi giữa 5 mô hình SGK (H.1.37, H.1.38, Thấu kính 1.44, Dân số 1.45, Dây điện ra đảo 1.46) và kéo thanh trượt để hoàn thành 3 nhiệm vụ!</p>
+              </div>
+              <div class="preset-row">
+                <button class="btn btn-primary btn-sm preset-btn" data-gpreset="cable" type="button">⚡ Dây điện 1.46</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="lens" type="button">🔍 Thấu kính 1.44</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="fig137" type="button">📈 Hình 1.37 (1.38)</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="fig138" type="button">📐 Hình 1.38 (1.39)</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="pop" type="button">🌍 Dân số 1.45</button>
+              </div>
+            </div>
+
+            <div class="sim-grid">
+              <div class="stage-wrap">
+                <canvas id="curveCanvas" aria-label="Mô phỏng đồ thị và bài toán thực tiễn cuối Chương I"></canvas>
+              </div>
+              <div class="sim-panel">
+                <div class="ctrl-box">
+                  <div class="ctrl-label"><span id="lblSliderX">Vị trí điểm nối $BM = x$ (km)</span><b id="valX0">5,00</b></div>
+                  <input id="slX0" type="range" min="0" max="10" step="0.25" value="5">
+                </div>
+
+                <div class="readout-grid">
+                  <div class="readout-item"><small id="roLbl1">Giá trị hàm số</small><b id="roVal1">470,16 tr</b></div>
+                  <div class="readout-item"><small id="roLbl2">Đạo hàm tại điểm xét</small><b id="roVal2">+9,05</b></div>
+                  <div class="readout-item"><small id="roLbl3">Tiệm cận / Cực trị</small><b id="roMax">CĐ/CT: x = 3 km</b></div>
+                  <div class="readout-item"><small id="roLbl4">Giá trị tối ưu / Giới hạn</small><b id="roMin">Min = 460 tr</b></div>
+                </div>
+                <div id="simNote" class="sim-note"></div>
+              </div>
+            </div>
+
+            <div class="missions-box">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <b style="font-size:13.5px; color:var(--gold-600);">🎯 3 Nhiệm vụ khám phá trực quan (Tự động chấm)</b>
+                <span id="missionSummary" class="badge">Hoàn thành: 0/3</span>
+              </div>
+              <div class="mission-grid">
+                <div id="mis-m1" class="mission-item">
+                  <div class="mission-status" id="mis-st-m1">○ Nhiệm vụ 1</div>
+                  Chọn <b>⚡ Dây điện 1.46</b>, kéo điểm $M$ tới $x = 3\text{ km}$ để đạt tổng chi phí lắp đặt nhỏ nhất $460$ triệu đồng.
+                </div>
+                <div id="mis-m2" class="mission-item">
+                  <div class="mission-status" id="mis-st-m2">○ Nhiệm vụ 2</div>
+                  Chọn <b>🔍 Thấu kính 1.44</b> ($f = 10$), kéo khoảng cách vật $p$ đến $p = 20$ để thấy ảnh tạo tại $q = 20$ ($p = 2f$).
+                </div>
+                <div id="mis-m3" class="mission-item">
+                  <div class="mission-status" id="mis-st-m3">○ Nhiệm vụ 3</div>
+                  Chọn <b>🌍 Dân số 1.45</b>, kéo $t$ đến $t = 24$ năm (năm 2047) để thấy tốc độ tăng đạt ngưỡng $\approx 1{,}6$ triệu người/năm.
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 5: VÍ DỤ GỢI Ý TỪNG BƯỚC -->
+        <section id="view-examples" class="view-stack hidden">
+          <div id="examplesContainer" class="view-stack">
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 1 (SGK Bài 1.40d · Trang 43) · Chiều biến thiên &amp; cực trị hàm phân thức 2/1</div>
+          <div class="ex-prob">Xét chiều biến thiên và tìm các cực trị (nếu có) của hàm số $y = \dfrac{x^2 + 2x + 2}{x + 1}$.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-0" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-0" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-0" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-0" class="hint-box hidden"><b>Gợi ý 1:</b> Tập xác định $D = \mathbb{R} \setminus \{-1\}$. Tách tử theo mẫu: $y = x + 1 + \dfrac{1}{x + 1}$.</div>
+          <div id="h2-0" class="hint-box hidden"><b>Gợi ý 2:</b> Tính đạo hàm $y' = 1 - \dfrac{1}{(x + 1)^2} = \dfrac{x(x + 2)}{(x + 1)^2}$. Giải $y' = 0$.</div>
+          <div id="sol-0" class="ex-sol hidden">• $y' = 0 \Leftrightarrow x = 0$ hoặc $x = -2$.<br>• Bảng xét dấu $y'$: dương trên $(-\infty; -2)$ và $(0; +\infty)$; âm trên $(-2; -1)$ và $(-1; 0)$.<br>• <b>Kết luận:</b> Hàm số đạt <b>cực đại</b> $y_{\text{CĐ}} = -2$ tại $x = -2$ và đạt <b>cực tiểu</b> $y_{\text{CT}} = 2$ tại $x = 0$.</div>
+        </article>
+      
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 2 (SGK Bài 1.42b · Trang 44) · Tìm tiệm cận đứng và tiệm cận xiên</div>
+          <div class="ex-prob">Tìm các tiệm cận của đồ thị hàm số $y = \dfrac{x^2 + 2x - 1}{2x - 1}$.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-1" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-1" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-1" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-1" class="hint-box hidden"><b>Gợi ý 1:</b> Tập xác định $D = \mathbb{R} \setminus \{\frac{1}{2}\}$. Kiểm tra giới hạn khi $x \to \frac{1}{2}^{\pm}$ để tìm tiệm cận đứng.</div>
+          <div id="h2-1" class="hint-box hidden"><b>Gợi ý 2:</b> Chia đa thức tử cho mẫu: $x^2 + 2x - 1 = (2x - 1)\left(\dfrac{1}{2}x + \dfrac{5}{4}\right) + \dfrac{1}{4}$.</div>
+          <div id="sol-1" class="ex-sol hidden">• $\lim\limits_{x \to \frac{1}{2}^+} y = +\infty$, $\lim\limits_{x \to \frac{1}{2}^-} y = -\infty \Rightarrow$ <b>Tiệm cận đứng:</b> $x = \dfrac{1}{2}$.<br>• Viết $y = \dfrac{1}{2}x + \dfrac{5}{4} + \dfrac{1/4}{2x - 1}$. Vì $\lim\limits_{x \to \pm\infty} \dfrac{1/4}{2x - 1} = 0 \Rightarrow$ <b>Tiệm cận xiên:</b> $y = \dfrac{1}{2}x + \dfrac{5}{4}$.</div>
+        </article>
+      
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 3 (SGK Bài 1.43c · Trang 44) · Khảo sát sự biến thiên và vẽ đồ thị</div>
+          <div class="ex-prob">Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \dfrac{x^2 - 2x}{x - 1}$.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-2" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-2" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-2" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-2" class="hint-box hidden"><b>Gợi ý 1:</b> TXĐ: $D = \mathbb{R} \setminus \{1\}$. Tách $y = x - 1 - \dfrac{1}{x - 1}$ để tính nhanh đạo hàm và tiệm cận.</div>
+          <div id="h2-2" class="hint-box hidden"><b>Gợi ý 2:</b> Tính $y' = 1 + \dfrac{1}{(x - 1)^2} &gt; 0\;\forall x \ne 1$. Xác định TCĐ $x = 1$ và TCX $y = x - 1$.</div>
+          <div id="sol-2" class="ex-sol hidden">• Hàm số luôn <b>đồng biến</b> trên $(-\infty; 1)$ và $(1; +\infty)$, không có cực trị.<br>• TCĐ: $x = 1$, TCX: $y = x - 1$, tâm đối xứng $I(1; 0)$.<br>• Đồ thị cắt $Ox$ tại $(0; 0)$ và $(2; 0)$.</div>
+        </article>
+      
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 4 (SGK Bài 1.44 · Trang 44) · Thấu kính hội tụ $\frac{1}{p} + \frac{1}{q} = \frac{1}{f}$</div>
+          <div class="ex-prob">Cho hệ thức thấu kính hội tụ $\dfrac{1}{p} + \dfrac{1}{q} = \dfrac{1}{f}$ ($p \in (f; +\infty)$). Viết $q = g(p)$, tính $\lim\limits_{p\to +\infty} g(p)$, $\lim\limits_{p\to f^+} g(p)$ và nêu ý nghĩa.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-3" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-3" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-3" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-3" class="hint-box hidden"><b>Gợi ý 1:</b> Từ $\dfrac{1}{q} = \dfrac{1}{f} - \dfrac{1}{p} = \dfrac{p - f}{fp}$, suy ra công thức $q = g(p)$.</div>
+          <div id="h2-3" class="hint-box hidden"><b>Gợi ý 2:</b> Tính $g'(p) = \dfrac{-f^2}{(p - f)^2} &lt; 0$ trên $(f; +\infty)$ để lập bảng biến thiên.</div>
+          <div id="sol-3" class="ex-sol hidden">• $q = g(p) = \dfrac{fp}{p - f}$ ($p &gt; f$).<br>• $\lim\limits_{p\to +\infty} g(p) = f$ (khi vật ở rất xa thấu kính, ảnh tạo ra nằm sát tiêu điểm ảnh $F'$).<br>• $\lim\limits_{p\to f^+} g(p) = +\infty$ (khi vật tiến lại gần tiêu điểm $F$, ảnh lùi ra xa vô cùng).</div>
+        </article>
+      
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 5 (SGK Bài 1.46 · Trang 44) · Đường dây điện từ nhà máy $A$ ra đảo $C$</div>
+          <div class="ex-prob">Khoảng cách từ đảo $C$ đến bờ biển $AB$ là $CB = 4\text{ km}$, $AB = 10\text{ km}$. Chi phí lắp đặt $1\text{ km}$ dây trên biển là $50$ triệu đồng, trên đất liền là $30$ triệu đồng. Xác định $M \in AB$ để tổng chi phí nhỏ nhất.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-4" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-4" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-4" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-4" class="hint-box hidden"><b>Gợi ý 1:</b> Đặt $BM = x$ ($0 \le x \le 10$). Khi đó $CM = \sqrt{x^2 + 16}$ và $AM = 10 - x$.</div>
+          <div id="h2-4" class="hint-box hidden"><b>Gợi ý 2:</b> Tổng chi phí $C(x) = 50\sqrt{x^2 + 16} + 30(10 - x)$. Giải $C'(x) = \dfrac{50x}{\sqrt{x^2 + 16}} - 30 = 0$.</div>
+          <div id="sol-4" class="ex-sol hidden">• $5x = 3\sqrt{x^2 + 16} \Leftrightarrow 25x^2 = 9x^2 + 144 \Leftrightarrow x = 3\text{ km}$ (nhận vì $0 \le 3 \le 10$).<br>• So sánh: $C(0) = 500$, $C(3) = 460$, $C(10) = 50\sqrt{116} \approx 538{,}52$ triệu.<br>• <b>Kết luận:</b> Đặt $M$ trên $AB$ cách $B$ là $3\text{ km}$ (cách $A$ là $7\text{ km}$) để chi phí nhỏ nhất là $460$ triệu đồng.</div>
+        </article>
+      </div>
+        </section>
+
+        <!-- VIEW 6: LUYỆN PHẢN XẠ NHANH -->
+        <section id="view-drill" class="view-stack hidden">
+          <article class="glass-card drill-card">
+            <div class="drill-top">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; color:var(--heading-ink);">⚡ Luyện phản xạ nhanh (Tổng hợp Chương I)</h2>
+                <p style="font-size:13px; color:var(--text-muted);">Sinh câu hỏi ngẫu nhiên không giới hạn theo 4 dạng trọng tâm: Đơn điệu &amp; Cực trị, Max/Min trên đoạn, Đường tiệm cận, Đọc đồ thị &amp; BBT.</p>
+              </div>
+              <div class="drill-stats">
+                <span class="drill-stat" id="drillScorePill">Đúng: 0 / 0</span>
+                <span class="drill-stat" id="drillStreakPill">🔥 Chuỗi: 0</span>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <button class="btn btn-primary btn-sm drill-cat" data-dcat="all" type="button">Tất cả dạng</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="mono_ext" type="button">Đơn điệu &amp; Cực trị</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="maxmin" type="button">GTLN – GTNN trên [a; b]</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="asym" type="button">Đường tiệm cận</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="graph_trap" type="button">Nhận diện đồ thị &amp; Bẫy</button>
+            </div>
+
+            <div id="drillStage" class="sgk-box" style="background:var(--surface-inset);">
+        <div class="q-prompt">Cho hàm số $y = f(x)$ thoả mãn $\lim\limits_{x\to -\infty} f(x) = 2$ và $\lim\limits_{x\to +\infty} f(x) = 2$. Khẳng định nào đúng?</div>
+        <div class="opt-grid">
+          <button class="opt-btn" data-dopt="0" type="button"><b>A.</b> Đồ thị có tiệm cận ngang $x = 2$</button><button class="opt-btn" data-dopt="1" type="button"><b>B.</b> Đồ thị có tiệm cận ngang $y = 2$</button><button class="opt-btn" data-dopt="2" type="button"><b>C.</b> Đồ thị có tiệm cận đứng $x = 2$</button><button class="opt-btn" data-dopt="3" type="button"><b>D.</b> Hàm số đạt cực đại tại $x = 2$</button>
+        </div>
+        <div id="drillExp" class="ex-sol hidden"></div>
+      </div>
+
+            <div style="display:flex; justify-content:flex-end;">
+              <button id="btnNextDrill" class="btn btn-grad" type="button">⚡ Sinh câu mới →</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 7: BÀI TẬP RÈN LUYỆN -->
+        <section id="view-practice" class="view-stack hidden">
+          <div id="pracContainer" class="view-stack">
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 1 (SGK Bài 1.30 · Tr. 42). Cho hàm số $y = f(x)$ có đạo hàm trên khoảng $(a; b)$. Phát biểu nào sau đây là đúng?</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p1" data-po="0" type="button"><b>A.</b> Nếu $f'(x) \ge 0\;\forall x \in (a; b)$ thì $f$ đồng biến trên $(a; b)$.</button><button class="opt-btn" data-pq="p1" data-po="1" type="button"><b>B.</b> Nếu $f'(x) &gt; 0\;\forall x \in (a; b)$ thì $f$ đồng biến trên $(a; b)$.</button><button class="opt-btn" data-pq="p1" data-po="2" type="button"><b>C.</b> $f$ đồng biến trên $(a; b) \Leftrightarrow f'(x) \ge 0\;\forall x \in (a; b)$.</button><button class="opt-btn" data-pq="p1" data-po="3" type="button"><b>D.</b> $f$ đồng biến trên $(a; b) \Leftrightarrow f'(x) &gt; 0\;\forall x \in (a; b)$.</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> Đáp án B đúng. Câu A, C sai vì thiếu điều kiện $f'(x) = 0$ tại chỉ hữu hạn điểm; câu D sai chiều thuận (ví dụ $y = x^3$).</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 2 (SGK Bài 1.33 · Tr. 42). Giá trị cực tiểu của hàm số $y = x^2\ln x$ là:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p2" data-po="0" type="button"><b>A.</b> $\dfrac{1}{e}$</button><button class="opt-btn" data-pq="p2" data-po="1" type="button"><b>B.</b> $-\dfrac{1}{e}$</button><button class="opt-btn" data-pq="p2" data-po="2" type="button"><b>C.</b> $-\dfrac{1}{2e}$</button><button class="opt-btn" data-pq="p2" data-po="3" type="button"><b>D.</b> $\dfrac{1}{2e}$</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> $y' = x(2\ln x + 1) = 0 \Leftrightarrow x = e^{-1/2}$. Thay vào được $y_{\text{CT}} = e^{-1}\left(-\dfrac{1}{2}\right) = -\dfrac{1}{2e}$.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 3 (SGK Bài 1.34 · Tr. 42). Giá trị lớn nhất của hàm số $y = (x - 2)^2 \cdot e^x$ trên đoạn $[1; 3]$ là:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p3" data-po="0" type="button"><b>A.</b> $0$</button><button class="opt-btn" data-pq="p3" data-po="1" type="button"><b>B.</b> $e^3$</button><button class="opt-btn" data-pq="p3" data-po="2" type="button"><b>C.</b> $e^4$</button><button class="opt-btn" data-pq="p3" data-po="3" type="button"><b>D.</b> $e$</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> $y' = x(x - 2)e^x = 0 \Leftrightarrow x = 2 \in (1; 3)$. So sánh $y(1) = e$, $y(2) = 0$, $y(3) = e^3 \Rightarrow \max = e^3$.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 4 (SGK Bài 1.35 · Tr. 42). Cho $\lim\limits_{x\to 2^+} f(x) = 1$, $\lim\limits_{x\to 2^-} f(x) = 1$, $\lim\limits_{x\to -\infty} f(x) = 2$ và $\lim\limits_{x\to +\infty} f(x) = 2$. Khẳng định nào đúng?</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p4" data-po="0" type="button"><b>A.</b> Đường thẳng $x = 2$ là tiệm cận đứng.</button><button class="opt-btn" data-pq="p4" data-po="1" type="button"><b>B.</b> Đường thẳng $y = 2$ là tiệm cận ngang.</button><button class="opt-btn" data-pq="p4" data-po="2" type="button"><b>C.</b> Đường thẳng $y = 1$ là tiệm cận ngang.</button><button class="opt-btn" data-pq="p4" data-po="3" type="button"><b>D.</b> Đường thẳng $x = 2$ là tiệm cận ngang.</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> Vì $\lim\limits_{x\to \pm\infty} f(x) = 2$ nên $y = 2$ là tiệm cận ngang; tại $x = 2$ hai giới hạn đều hữu hạn nên không phải tiệm cận đứng.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 5 (SGK Bài 1.36 · Tr. 42). Tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2 + 2x - 2}{x + 2}$ là:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p5" data-po="0" type="button"><b>A.</b> $y = -2$</button><button class="opt-btn" data-pq="p5" data-po="1" type="button"><b>B.</b> $y = 1$</button><button class="opt-btn" data-pq="p5" data-po="2" type="button"><b>C.</b> $y = x + 2$</button><button class="opt-btn" data-pq="p5" data-po="3" type="button"><b>D.</b> $y = x$</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> Ta có $y = \dfrac{x(x + 2) - 2}{x + 2} = x - \dfrac{2}{x + 2}$, nên tiệm cận xiên là $y = x$.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 6 (SGK Bài 1.39 · Tr. 43). Đồ thị Hình 1.38 (TCĐ $x = -1$, TCX $y = x$, qua $(0; 1)$ và $(-2; -3)$) là đồ thị của hàm số:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p6" data-po="0" type="button"><b>A.</b> $y = x - \dfrac{1}{x + 1}$</button><button class="opt-btn" data-pq="p6" data-po="1" type="button"><b>B.</b> $y = \dfrac{2x + 1}{x + 1}$</button><button class="opt-btn" data-pq="p6" data-po="2" type="button"><b>C.</b> $y = \dfrac{x^2 - x + 1}{x + 1}$</button><button class="opt-btn" data-pq="p6" data-po="3" type="button"><b>D.</b> $y = \dfrac{x^2 + x + 1}{x + 1}$</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> $y = \dfrac{x^2 + x + 1}{x + 1} = x + \dfrac{1}{x + 1}$ có TCĐ $x = -1$, TCX $y = x$, và đi qua $(0; 1)$. </div>
+          </article>
+        </div>
+        </section>
+
+        <!-- VIEW 8: TỪ VỰNG (TIẾNG ANH + IPA + 🔊 EN + TIẾNG VIỆT DẠNG CHỮ) -->
+        <section id="view-vocab" class="view-stack hidden">
+          <div id="vocabGrid" class="vocab-grid">
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Monotonicity</div>
+          <div class="vocab-ipa">/ˌmɒn.ə.təˈnɪs.ə.ti/</div>
+          <div class="vocab-vi">Tính đơn điệu</div>
+          <div class="vocab-def">Tính chất hàm số luôn đồng biến (tăng) hoặc luôn nghịch biến (giảm) trên một khoảng K.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="0" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Local Extremum</div>
+          <div class="vocab-ipa">/ˈləʊ.kəl ɪkˈstriː.məm/</div>
+          <div class="vocab-vi">Cực trị của hàm số</div>
+          <div class="vocab-def">Giá trị cực đại hoặc cực tiểu mà hàm số đạt được trong một lân cận của điểm x₀.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="1" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Global Maximum</div>
+          <div class="vocab-ipa">/ˈɡləʊ.bəl ˈmæk.sɪ.məm/</div>
+          <div class="vocab-vi">Giá trị lớn nhất (GTLN)</div>
+          <div class="vocab-def">Giá trị lớn hơn hoặc bằng mọi f(x) trên tập xác định D và đạt được tại ít nhất một x₀ ∈ D.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="2" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Global Minimum</div>
+          <div class="vocab-ipa">/ˈɡləʊ.bəl ˈmɪn.ɪ.məm/</div>
+          <div class="vocab-vi">Giá trị nhỏ nhất (GTNN)</div>
+          <div class="vocab-def">Giá trị nhỏ hơn hoặc bằng mọi f(x) trên tập xác định D và đạt được tại ít nhất một x₀ ∈ D.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="3" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Horizontal Asymptote</div>
+          <div class="vocab-ipa">/ˌhɒr.ɪˈzɒn.təl ˈæs.ɪm.təʊt/</div>
+          <div class="vocab-vi">Tiệm cận ngang</div>
+          <div class="vocab-def">Đường thẳng nằm ngang y = y₀ mà đồ thị tiến sát khi x → +∞ hoặc x → −∞.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="4" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Vertical Asymptote</div>
+          <div class="vocab-ipa">/ˈvɜː.tɪ.kəl ˈæs.ɪm.təʊt/</div>
+          <div class="vocab-vi">Tiệm cận đứng</div>
+          <div class="vocab-def">Đường thẳng đứng x = x₀ khi ít nhất một giới hạn một bên tại x₀ bằng +∞ hoặc −∞.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="5" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Oblique Asymptote</div>
+          <div class="vocab-ipa">/əˈbliːk ˈæs.ɪm.təʊt/</div>
+          <div class="vocab-vi">Tiệm cận xiên</div>
+          <div class="vocab-def">Đường thẳng y = ax + b (a ≠ 0) mà khoảng cách từ đồ thị tới nó dần về 0 khi x → ±∞.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="6" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Variation Table</div>
+          <div class="vocab-ipa">/ˌveə.riˈeɪ.ʃən ˈteɪ.bəl/</div>
+          <div class="vocab-vi">Bảng biến thiên</div>
+          <div class="vocab-def">Bảng tóm tắt tập xác định, dấu đạo hàm f'(x), chiều biến thiên, cực trị và các giới hạn.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="7" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Center of Symmetry</div>
+          <div class="vocab-ipa">/ˈsen.tər əv ˈsɪm.ə.tri/</div>
+          <div class="vocab-vi">Tâm đối xứng</div>
+          <div class="vocab-def">Điểm uốn của đồ thị bậc 3 hoặc giao điểm hai tiệm cận của đồ thị hàm phân thức.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="8" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Converging Lens</div>
+          <div class="vocab-ipa">/kənˈvɜː.dʒɪŋ lenz/</div>
+          <div class="vocab-vi">Thấu kính hội tụ</div>
+          <div class="vocab-def">Thấu kính quang học có tiêu cự f &gt; 0 liên hệ khoảng cách vật–ảnh bởi 1/p + 1/q = 1/f.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="9" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Focal Length</div>
+          <div class="vocab-ipa">/ˈfəʊ.kəl leŋθ/</div>
+          <div class="vocab-vi">Tiêu cự</div>
+          <div class="vocab-def">Khoảng cách từ quang tâm thấu kính đến tiêu điểm chính F (hoặc F').</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="10" type="button">🔊 EN</button>
+          </div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">Cost Minimization</div>
+          <div class="vocab-ipa">/kɒst ˌmɪn.ɪ.maɪˈzeɪ.ʃən/</div>
+          <div class="vocab-vi">Tối thiểu hoá chi phí</div>
+          <div class="vocab-def">Bài toán ứng dụng đạo hàm để tìm phương án thiết kế có tổng chi phí thấp nhất.</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="11" type="button">🔊 EN</button>
+          </div>
+        </article>
+      </div>
+        </section>
+
+        <!-- VIEW 9: ĐỀ ÔN TẬP 25 PHÚT -->
+        <section id="view-exam" class="view-stack hidden">
+          <article class="glass-card" style="padding:18px 20px;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+              <div>
+                <h2 style="font-size:18px; font-weight:800; color:var(--heading-ink);">📝 Đề Ôn Tập Cuối Chương I (3 phần GDPT 2018 · 10 điểm)</h2>
+                <p style="font-size:13px; color:var(--text-muted);">Phần I: 6 câu TN (3,0đ) · Phần II: 2 câu Đúng/Sai (4,0đ) · Phần III: 4 câu Trả lời ngắn (3,0đ).</p>
+              </div>
+              <div class="pill-group" style="flex:0 0 auto; min-width:220px;" role="group" aria-label="Chế độ làm đề">
+                <button id="btnExamReal" class="active" type="button">⏱️ Thi thật</button>
+                <button id="btnExamPractice" type="button">🎯 Chấm từng câu</button>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-top:14px; padding-top:12px; border-top:1px solid var(--border-soft);">
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <div id="timerDisplay" class="timer-display">25:00</div>
+                <button id="btnStartTimer" class="btn btn-soft btn-sm" type="button">▶ Bắt đầu</button>
+                <button id="btnResetExam" class="btn btn-dark btn-sm" type="button">↺ Làm lại</button>
+              </div>
+              <button id="btnSubmitExam" class="btn btn-grad" type="button">✅ Nộp bài &amp; Chấm điểm</button>
+            </div>
+
+            <div id="studentSubmitBar" style="margin-top:12px; padding:12px 14px; border-radius:12px; background:var(--bg-800); border:1px solid var(--border-soft); display:flex; flex-wrap:wrap; align-items:center; gap:10px; justify-content:space-between;">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; flex:1 1 320px;">
+                <span style="font-size:12.5px; font-weight:700; color:var(--sky-600);">🧑‍🎓 Thông tin nộp bài:</span>
+                <input id="stuNameInput" type="text" placeholder="Họ và tên học sinh..." style="flex:1 1 160px; min-width:140px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-850); color:var(--text-main); font-size:13px;">
+                <input id="stuClassInput" type="text" placeholder="Lớp (VD: 12A1)" style="width:115px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-850); color:var(--text-main); font-size:13px;">
+              </div>
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span id="webhookBadge" style="font-size:11.5px; font-weight:700; padding:4px 9px; border-radius:999px; background:var(--orange-bg); color:var(--orange-600); border:1px solid var(--orange-bd);">Chưa gắn link Sheets</span>
+                <button id="btnToggleWebhookCfg" type="button" class="btn btn-soft btn-sm" style="font-size:12px; padding:5px 10px;">⚙️ Link Sheets (GV)</button>
+              </div>
+              <div id="webhookCfgPanel" class="hidden" style="width:100%; margin-top:4px; padding-top:10px; border-top:1px dashed var(--border-soft); display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+                <input id="webhookUrlInput" type="url" placeholder="Dán link Google Apps Script Web App (https://script.google.com/macros/s/.../exec)" style="flex:1 1 280px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-850); color:var(--text-main); font-size:12.5px;">
+                <button id="btnSaveWebhookUrl" type="button" class="btn btn-primary btn-sm">💾 Lưu link</button>
+                <button id="btnTestWebhook" type="button" class="btn btn-soft btn-sm">🧪 Gửi thử 1 dòng</button>
+              </div>
+            </div>
+            <div id="webhookStatusMsg" class="hidden" style="margin-top:8px; padding:9px 12px; border-radius:10px; font-size:12.5px; font-weight:600;"></div>
+          </article>
+
+          <div id="scoreBanner" class="score-banner hidden"></div>
+          <div id="examContainer" class="view-stack"><h3 style="font-size:15px; font-weight:800; color:var(--sky-300);">PHẦN I. Trắc nghiệm nhiều lựa chọn (6 câu · 3,0 điểm)</h3><article class="glass-card q-card">
+          <div class="q-prompt">Câu 1 (SGK Bài 1.31 · Tr. 42). Hàm số nào sau đây nghịch biến trên $\mathbb{R}$?</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="0" data-eo="0" type="button"><b>A.</b> $y = -x^3 + 3x^2 - 9x$</button><button class="opt-btn" data-emc="0" data-eo="1" type="button"><b>B.</b> $y = -x^3 + x + 1$</button><button class="opt-btn" data-emc="0" data-eo="2" type="button"><b>C.</b> $y = \dfrac{x - 1}{x - 2}$</button><button class="opt-btn" data-emc="0" data-eo="3" type="button"><b>D.</b> $y = 2x^2 + 3x + 2$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $y' = -3x^2 + 6x - 9 = -3(x - 1)^2 - 6 &lt; 0\;\forall x \in \mathbb{R}$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 2 (SGK Bài 1.32 · Tr. 42). Hàm số nào dưới đây không có cực trị?</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="1" data-eo="0" type="button"><b>A.</b> $y = |x|$</button><button class="opt-btn" data-emc="1" data-eo="1" type="button"><b>B.</b> $y = x^4$</button><button class="opt-btn" data-emc="1" data-eo="2" type="button"><b>C.</b> $y = -x^3 + x$</button><button class="opt-btn" data-emc="1" data-eo="3" type="button"><b>D.</b> $y = \dfrac{2x - 1}{x + 1}$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> Hàm phân thức bậc 1/1 có $y' = \dfrac{3}{(x + 1)^2} &gt; 0\;\forall x \ne -1$ nên không có cực trị.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 3 (SGK Bài 1.33 · Tr. 42). Giá trị cực tiểu của hàm số $y = x^2\ln x$ là:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="2" data-eo="0" type="button"><b>A.</b> $\dfrac{1}{e}$</button><button class="opt-btn" data-emc="2" data-eo="1" type="button"><b>B.</b> $-\dfrac{1}{e}$</button><button class="opt-btn" data-emc="2" data-eo="2" type="button"><b>C.</b> $-\dfrac{1}{2e}$</button><button class="opt-btn" data-emc="2" data-eo="3" type="button"><b>D.</b> $\dfrac{1}{2e}$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $y' = x(2\ln x + 1) = 0 \Leftrightarrow x = e^{-1/2} \Rightarrow y_{\text{CT}} = -\dfrac{1}{2e}$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 4 (SGK Bài 1.34 · Tr. 42). Giá trị lớn nhất của $y = (x - 2)^2 e^x$ trên đoạn $[1; 3]$ là:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="3" data-eo="0" type="button"><b>A.</b> $0$</button><button class="opt-btn" data-emc="3" data-eo="1" type="button"><b>B.</b> $e^3$</button><button class="opt-btn" data-emc="3" data-eo="2" type="button"><b>C.</b> $e^4$</button><button class="opt-btn" data-emc="3" data-eo="3" type="button"><b>D.</b> $e$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $y(1) = e, y(2) = 0, y(3) = e^3 \Rightarrow \max = e^3$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 5 (SGK Bài 1.37 · Tr. 43). Hàm số $y = f(x)$ xác định trên $\mathbb{R}\setminus\{1; 3\}$ có $\lim_{x\to 1^-} f(x) = -1$, $\lim_{x\to 1^+} f(x) = 7$, $\lim_{x\to 3^-} f(x) = +\infty$, $\lim_{x\to -\infty} f(x) = 1$, $\lim_{x\to +\infty} f(x) = -1$. Khẳng định nào <b>sai</b>?</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="4" data-eo="0" type="button"><b>A.</b> Đường thẳng $y = 1$ là TCN</button><button class="opt-btn" data-emc="4" data-eo="1" type="button"><b>B.</b> Đường thẳng $y = -1$ là TCN</button><button class="opt-btn" data-emc="4" data-eo="2" type="button"><b>C.</b> Đường thẳng $x = 3$ là TCĐ</button><button class="opt-btn" data-emc="4" data-eo="3" type="button"><b>D.</b> Đường thẳng $x = 1$ là TCĐ</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> Tại $x = 1$, các giới hạn một bên đều hữu hạn ($-1$ và $7$) nên $x = 1$ không phải tiệm cận đứng.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 6 (SGK Bài 1.38 · Tr. 43). Đồ thị Hình 1.37 có TCĐ $x = -1$, TCN $y = 2$, cắt $Oy$ tại $(0; 1)$ là đồ thị của hàm số:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="5" data-eo="0" type="button"><b>A.</b> $y = \dfrac{x + 2}{x + 1}$</button><button class="opt-btn" data-emc="5" data-eo="1" type="button"><b>B.</b> $y = \dfrac{2x + 1}{x + 1}$</button><button class="opt-btn" data-emc="5" data-eo="2" type="button"><b>C.</b> $y = \dfrac{x - 1}{x + 1}$</button><button class="opt-btn" data-emc="5" data-eo="3" type="button"><b>D.</b> $y = \dfrac{x + 3}{1 - x}$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> Với $y = \dfrac{2x + 1}{x + 1}$: TCĐ $x = -1$, TCN $y = 2$, tại $x = 0$ thì $y = 1$.</div>
+        </article><h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN II. Trắc nghiệm Đúng / Sai (2 câu · 4,0 điểm)</h3><article class="glass-card q-card"><div class="q-prompt">Câu 7 (SGK Bài 1.44 · Trang 44). Một thấu kính hội tụ có tiêu cự $f &gt; 0$. Khoảng cách $p &gt; f$ từ vật đến thấu kính liên hệ với khoảng cách $q$ từ ảnh đến thấu kính bởi $\dfrac{1}{p} + \dfrac{1}{q} = \dfrac{1}{f}$. Xét tính Đúng/Sai:</div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">a) Công thức biểu diễn $q$ theo $p$ là $q = g(p) = \dfrac{fp}{p - f}$ với $p \in (f; +\infty)$.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_0" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_0" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">b) $\lim\limits_{p\to +\infty} g(p) = f$ và $\lim\limits_{p\to f^+} g(p) = +\infty$.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_1" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_1" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">c) Hàm số $q = g(p)$ đồng biến trên khoảng $(f; +\infty)$.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_2" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_2" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">d) Khi vật đặt rất xa thấu kính thì ảnh tiến dần về tiêu điểm $F'$.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_3" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_3" data-val="0" type="button">Sai</button>
+            </div>
+          </div></article><article class="glass-card q-card"><div class="q-prompt">Câu 8 (SGK Bài 1.43c · Trang 44). Cho hàm số $y = \dfrac{x^2 - 2x}{x - 1}$ có đồ thị $(C)$. Xét các mệnh đề:</div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">a) Hàm số đồng biến trên các khoảng $(-\infty; 1)$ và $(1; +\infty)$.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_0" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_0" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">b) Đồ thị $(C)$ có hai điểm cực trị.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_1" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_1" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">c) Đồ thị $(C)$ nhận đường thẳng $y = x - 1$ làm tiệm cận xiên.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_2" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_2" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">d) Giao điểm hai đường tiệm cận của $(C)$ là $I(1; 0)$.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_3" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_3" data-val="0" type="button">Sai</button>
+            </div>
+          </div></article><h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN III. Trả lời ngắn (4 câu · 3,0 điểm)</h3><article class="glass-card q-card">
+          <div class="q-prompt">Câu 9 (SGK Bài 1.46 · Tr. 44). Nhà máy $A$, đảo $C$ cách bờ $AB$ là $CB = 4\text{ km}$, $AB = 10\text{ km}$. Chi phí $1\text{ km}$ dây trên biển là $50$ triệu, trên đất liền là $30$ triệu. Tổng chi phí lắp đặt nhỏ nhất bằng bao nhiêu triệu đồng?</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="0" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> $C(x) = 50\sqrt{x^2 + 16} + 30(10 - x)$ đạt min tại $x = 3\text{ km}$ với $C(3) = 460$ triệu đồng.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 10 (SGK Bài 1.45a · Tr. 44). Dân số một quốc gia sau $t$ năm kể từ năm 2023 là $N(t) = 100e^{0{,}012t}$ (triệu người). Ước tính dân số năm 2030 (làm tròn đến hàng phần trăm, đơn vị triệu người) là:</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="1" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> Năm 2030 ứng với $t = 7 \Rightarrow N(7) = 100e^{0{,}084} \approx 108{,}76$ triệu người.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 11 (SGK Bài 1.45c · Tr. 44). Với mô hình $N(t) = 100e^{0{,}012t}$, tốc độ tăng dân số đạt $1{,}6$ triệu người/năm sau khoảng bao nhiêu năm kể từ 2023 (làm tròn đến hàng đơn vị)?</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="2" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> $N'(t) = 1{,}2e^{0{,}012t} = 1{,}6 \Rightarrow t = \dfrac{\ln(4/3)}{0{,}012} \approx 23{,}97 \approx 24$ năm.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 12 (SGK Bài 1.40d · Tr. 43). Giá trị cực tiểu của hàm số $y = \dfrac{x^2 + 2x + 2}{x + 1}$ bằng bao nhiêu?</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="3" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> $y' = 1 - \dfrac{1}{(x + 1)^2} = 0 \Leftrightarrow x = 0$ (CT) hoặc $x = -2$ (CĐ). $y_{\text{CT}} = y(0) = 2$.</div>
+        </article></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL PHIẾU IN PDF A4 -->
+  <div id="pdfModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Xem trước phiếu tóm tắt PDF">
+    <div class="pdf-modal-bar">
+      <b style="font-size:14px;">📄 Phiếu Tóm Tắt Kiến Thức A4 · Ôn tập cuối Chương I</b>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btnDoPrint" class="btn btn-pdf btn-sm" type="button">🖨️ In / Lưu PDF</button>
+        <button id="btnDownloadPrintHtml" class="btn btn-soft btn-sm" type="button">⬇️ Tải phiếu in (.html)</button>
+        <button id="btnClosePdf" class="btn btn-dark btn-sm" type="button">✕ Đóng</button>
+      </div>
+    </div>
+    <div class="pdf-tip">
+      💡 <b>Mẹo in PDF:</b> Bấm <b>In / Lưu PDF</b> (chọn <i>Save as PDF</i>). Nếu trình duyệt chặn hộp thoại in trong khung xem trước, hãy bấm <b>Tải phiếu in (.html)</b> rồi mở tệp vừa tải bằng Chrome/Edge để in PDF A4 chuẩn nét!
+    </div>
+    <section id="printSheet"></section>
+  </div>
+
+  <!-- MODAL XÁC NHẬN ĐẶT LẠI TIẾN ĐỘ -->
+  <div id="resetModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Xác nhận đặt lại tiến độ">
+    <div class="confirm-box">
+      <h3 style="font-size:16px; font-weight:800; color:var(--heading-ink); margin-bottom:8px;">↺ Đặt lại tiến độ tự học?</h3>
+      <p style="font-size:13.5px; color:var(--text-sub); margin-bottom:16px;">Toàn bộ dấu tích hoàn thành, chuỗi streak, nhiệm vụ mô phỏng và điểm bài tập của phần Ôn tập cuối Chương I sẽ được đưa về ban đầu.</p>
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button id="btnCancelReset" class="btn btn-dark btn-sm" type="button">Huỷ</button>
+        <button id="btnConfirmReset" class="btn btn-danger-soft btn-sm" type="button">Đặt lại ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    "use strict";
+    const STORAGE_KEY = 'toan12_c1_ontap_lms_v2';
+    const VIEW_ORDER = ['video', 'sgk', 'theory', 'sim', 'examples', 'drill', 'practice', 'vocab', 'exam'];
+
+    const I18N = {
+      vi: {
+        sbBrandTitle: 'Toán 12 · KNTT',
+        sbBrandSub: 'Cuối Chương I (Tr. 42–44)',
+        lblProgress: 'Tiến độ tự học',
+        grpLearn: 'HỌC & KHÁM PHÁ',
+        grpSkill: 'RÈN KĨ NĂNG',
+        grpEval: 'ĐÁNH GIÁ',
+        bcPrefix: 'Toán 12 · Chương I · Ôn tập cuối chương',
+        h1: 'Bài tập cuối Chương I: Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số',
+        goal: 'Hệ thống hoá toàn bộ Chương I qua 17 bài tập SGK (1.30–1.46): đơn điệu, cực trị, GTLN–GTNN, đường tiệm cận, nhận diện đồ thị và các mô hình thực tiễn (thấu kính hội tụ, dân số, kéo dây điện ra đảo).',
+        nav_video: 'Video bài giảng',
+        nav_sgk: 'Nội dung SGK',
+        nav_theory: 'Tóm tắt & Bẫy thi',
+        nav_sim: 'Mô phỏng & Nhiệm vụ',
+        nav_examples: 'Ví dụ (Gợi ý từng bước)',
+        nav_drill: 'Luyện phản xạ nhanh',
+        nav_practice: 'Bài tập rèn luyện',
+        nav_vocab: 'Từ vựng VI–EN',
+        nav_exam: 'Đề ôn tập 25 phút'
+      },
+      en: {
+        sbBrandTitle: 'Grade 12 Math · KNTT',
+        sbBrandSub: 'Chapter I Review (pp. 42–44)',
+        lblProgress: 'Learning Progress',
+        grpLearn: 'LEARN & EXPLORE',
+        grpSkill: 'SKILL BUILDER',
+        grpEval: 'ASSESSMENT',
+        bcPrefix: 'Grade 12 Math · Ch. I · Chapter Review',
+        h1: 'Chapter I Review: Applications of Derivatives in Curve Sketching & Modeling',
+        goal: 'Consolidate all Chapter I concepts through 17 textbook problems (1.30–1.46): monotonicity, extrema, global max/min, asymptotes, graph recognition, and real-world optimization.',
+        nav_video: 'Lecture Video',
+        nav_sgk: 'Textbook Content',
+        nav_theory: 'Summary & Traps',
+        nav_sim: 'Interactive Lab & Missions',
+        nav_examples: 'Worked Examples (Hints)',
+        nav_drill: 'Rapid Reflex Drill',
+        nav_practice: 'Practice Problems',
+        nav_vocab: 'Vocabulary VI–EN',
+        nav_exam: '25-Min Review Test'
+      }
+    };
+
+    function defaultState() {
+      return {
+        visited: { video: true },
+        missions: { m1: false, m2: false, m3: false },
+        trapSolved: false,
+        drillCorrect: 0,
+        drillTotal: 0,
+        pracChosen: {},
+        streak: 0,
+        bestExamScore: null
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = window.localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        const parsed = JSON.parse(raw);
+        return Object.assign(defaultState(), parsed, {
+          visited: Object.assign({ video: true }, parsed.visited || {}),
+          missions: Object.assign({ m1: false, m2: false, m3: false }, parsed.missions || {}),
+          pracChosen: parsed.pracChosen || {}
+        });
+      } catch (e) { return defaultState(); }
+    }
+
+    let state = loadState();
+    function saveState() {
+      try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    let lang = 'vi';
+    let isDark = false;
+    let currentView = 'video';
+    let gpreset = 'cable';
+
+    function fmt(n, d = 2) {
+      if (!Number.isFinite(n)) return '—';
+      const s = n.toFixed(d);
+      return lang === 'vi' ? s.replace('.', ',') : s;
+    }
+
+    function typesetEl(el) {
+      if (window.MathJax && MathJax.typesetPromise) {
+        MathJax.typesetPromise(el ? [el] : undefined).catch(() => {});
+      }
+    }
+
+    function updateProgressUI() {
+      const mDone = ['m1', 'm2', 'm3'].filter(k => state.missions[k]).length;
+      const pDone = Object.keys(state.pracChosen).length;
+      let pts = 0;
+      if (state.visited.sgk) pts += 1;
+      if (state.visited.theory) pts += 0.5;
+      if (state.trapSolved) pts += 1;
+      pts += (mDone / 3) * 2;
+      if (state.visited.examples) pts += 1;
+      if (state.drillCorrect >= 3) pts += 1.5; else pts += Math.min(1.5, state.drillCorrect * 0.5);
+      pts += (pDone / 6) * 1.5;
+      if (state.visited.vocab) pts += 0.5;
+      if (state.bestExamScore !== null) pts += 1;
+
+      const pct = Math.min(100, Math.round((pts / 10) * 100));
+      document.getElementById('progPercent').textContent = pct + '%';
+      document.getElementById('progFill').style.width = pct + '%';
+      document.getElementById('statStreak').textContent = String(state.streak);
+      document.getElementById('statBest').textContent = state.bestExamScore !== null ? `${fmt(state.bestExamScore, 1)}/10` : '—/10';
+
+      document.getElementById('meta-sgk').innerHTML = state.visited.sgk ? '<span class="sb-check">✓</span>' : '';
+      document.getElementById('meta-theory').innerHTML = state.trapSolved ? '<span class="sb-check">✓</span>' : (state.visited.theory ? '<span class="sb-chip">1/2</span>' : '');
+      document.getElementById('meta-sim').innerHTML = mDone === 3 ? '<span class="sb-check">✓</span>' : `<span class="sb-chip">${mDone}/3</span>`;
+      document.getElementById('meta-examples').innerHTML = state.visited.examples ? '<span class="sb-check">✓</span>' : '';
+      document.getElementById('meta-drill').innerHTML = state.drillCorrect >= 3 ? '<span class="sb-check">✓</span>' : `<span class="sb-chip">${state.drillCorrect}/3</span>`;
+      document.getElementById('meta-practice').innerHTML = pDone === 6 ? '<span class="sb-check">✓</span>' : `<span class="sb-chip">${pDone}/6</span>`;
+      document.getElementById('meta-vocab').innerHTML = state.visited.vocab ? '<span class="sb-check">✓</span>' : '';
+      document.getElementById('meta-exam').innerHTML = state.bestExamScore !== null ? `<span class="sb-chip done">${fmt(state.bestExamScore, 1)}đ</span>` : '';
+
+      document.getElementById('missionSummary').textContent = `Hoàn thành: ${mDone}/3`;
+      ['m1', 'm2', 'm3'].forEach((k, i) => {
+        const box = document.getElementById('mis-' + k);
+        const st = document.getElementById('mis-st-' + k);
+        if (state.missions[k]) {
+          box.classList.add('done');
+          st.textContent = `✓ Nhiệm vụ ${i + 1} · Hoàn thành`;
+        } else {
+          box.classList.remove('done');
+          st.textContent = `○ Nhiệm vụ ${i + 1}`;
+        }
+      });
+    }
+
+    function recordAnswer(isCorrect) {
+      if (isCorrect) state.streak += 1;
+      else state.streak = 0;
+      saveState();
+      updateProgressUI();
+    }
+
+    function switchView(viewId) {
+      if (!VIEW_ORDER.includes(viewId)) return;
+      currentView = viewId;
+      state.visited[viewId] = true;
+      saveState();
+
+      VIEW_ORDER.forEach(v => {
+        document.getElementById('view-' + v).classList.toggle('hidden', v !== viewId);
+      });
+      document.querySelectorAll('.sb-nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.view === viewId);
+      });
+
+      const dict = I18N[lang];
+      document.getElementById('bcCurrent').textContent = dict['nav_' + viewId] || viewId;
+      const idx = VIEW_ORDER.indexOf(viewId);
+      document.getElementById('btnPrevSection').disabled = idx <= 0;
+      document.getElementById('btnNextSection').disabled = idx >= VIEW_ORDER.length - 1;
+
+      document.body.classList.remove('mobile-nav-open');
+      document.getElementById('sidebarBackdrop').classList.add('hidden');
+      updateProgressUI();
+      if (viewId === 'sim') requestAnimationFrame(drawCurveLab);
+      typesetEl(document.getElementById('view-' + viewId));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* =====================================================================
+       VIEW 4: MÔ PHỎNG CANVAS (5 MÔ HÌNH SGK CUỐI CHƯƠNG I)
+       ===================================================================== */
+    const G_PRESETS = {
+      cable: {
+        name: 'C(x) = 50√(x² + 16) + 30(10 − x) (Bài 1.46)',
+        sliderLbl: 'Vị trí điểm nối BM = x (km)', unit: 'triệu',
+        xmin: 0, xmax: 10, ymin: 430, ymax: 560, slMin: 0, slMax: 10, slStep: 0.25, slInit: 5,
+        f: x => 50 * Math.sqrt(x * x + 16) + 30 * (10 - x),
+        df: x => (50 * x) / Math.sqrt(x * x + 16) - 30,
+        lbl3: 'Điểm cực tiểu', maxTxt: 'x = 3 km (cách B)',
+        lbl4: 'Chi phí nhỏ nhất', minTxt: '460 triệu đồng',
+        optX: 3, vAsym: null, hAsym: null, oAsym: null,
+        note: 'Khi x = 3 km, chi phí đạt cực tiểu C(3) = 460 triệu đồng (C\'(3) = 0)!'
+      },
+      lens: {
+        name: 'q = g(p) = 10p / (p − 10) với f = 10 (Bài 1.44)',
+        sliderLbl: 'Khoảng cách vật p (cm, p > 10)', unit: 'cm',
+        xmin: 10, xmax: 60, ymin: 0, ymax: 80, slMin: 12, slMax: 60, slStep: 1, slInit: 25,
+        f: p => (10 * p) / (p - 10),
+        df: p => -100 / Math.pow(p - 10, 2),
+        lbl3: 'TCĐ & TCN', maxTxt: 'p = 10, q = 10',
+        lbl4: 'Nhận xét p = 2f', minTxt: 'p = 20 ⇒ q = 20',
+        optX: 20, vAsym: 10, hAsym: 10, oAsym: null,
+        note: 'p → +∞ thì q → f = 10 (TCN); p → 10⁺ thì q → +∞ (TCĐ). Tại p = 20 (2f), ảnh thật đối xứng q = 20!'
+      },
+      fig137: {
+        name: 'y = (2x + 1)/(x + 1) (Hình 1.37 · Bài 1.38)',
+        sliderLbl: 'Hoành độ x', unit: '',
+        xmin: -6, xmax: 5, ymin: -5, ymax: 8, slMin: -5.5, slMax: 4.5, slStep: 0.2, slInit: 0,
+        f: x => Math.abs(x + 1) < 0.08 ? NaN : (2 * x + 1) / (x + 1),
+        df: x => Math.abs(x + 1) < 0.08 ? NaN : 1 / Math.pow(x + 1, 2),
+        lbl3: 'TCĐ & TCN', maxTxt: 'x = −1; y = 2',
+        lbl4: 'Giao Oy', minTxt: '(0; 1) — Đáp án B',
+        optX: 0, vAsym: -1, hAsym: 2, oAsym: null,
+        note: 'Đồ thị Hình 1.37: TCĐ x = −1, TCN y = 2, y\' > 0 trên từng khoảng, cắt Oy tại (0; 1).'
+      },
+      fig138: {
+        name: 'y = (x² + x + 1)/(x + 1) (Hình 1.38 · Bài 1.39)',
+        sliderLbl: 'Hoành độ x', unit: '',
+        xmin: -5, xmax: 4, ymin: -7, ymax: 6, slMin: -4.5, slMax: 3.5, slStep: 0.2, slInit: 0,
+        f: x => Math.abs(x + 1) < 0.08 ? NaN : (x * x + x + 1) / (x + 1),
+        df: x => Math.abs(x + 1) < 0.08 ? NaN : 1 - 1 / Math.pow(x + 1, 2),
+        lbl3: 'TCĐ & TCX', maxTxt: 'x = −1; y = x',
+        lbl4: 'Cực trị', minTxt: 'CĐ (−2;−3), CT (0;1)',
+        optX: 0, vAsym: -1, hAsym: null, oAsym: { a: 1, b: 0 },
+        note: 'Đồ thị Hình 1.38: TCĐ x = −1, TCX y = x, cực đại (−2; −3), cực tiểu (0; 1) → Đáp án D.'
+      },
+      pop: {
+        name: 'N(t) = 100·e^(0,012t) (Bài 1.45)',
+        sliderLbl: 'Thời gian t (năm kể từ 2023)', unit: 'triệu',
+        xmin: 0, xmax: 50, ymin: 90, ymax: 190, slMin: 0, slMax: 50, slStep: 1, slInit: 7,
+        f: t => 100 * Math.exp(0.012 * t),
+        df: t => 1.2 * Math.exp(0.012 * t),
+        lbl3: 'Năm tương ứng', maxTxt: '2023 + t',
+        lbl4: 'Mục tiêu N\'(t)=1,6', minTxt: 't ≈ 24 (năm 2047)',
+        optX: 24, vAsym: null, hAsym: null, oAsym: null,
+        note: 'N(7) ≈ 108,763 tr (2030); N(12) ≈ 115,488 tr (2035). Tốc độ tăng đạt 1,6 triệu/năm tại t ≈ 23,97 (năm 2047).'
+      }
+    };
+
+    function checkMissions(x0) {
+      let changed = false;
+      if (gpreset === 'cable' && Math.abs(x0 - 3) <= 0.05 && !state.missions.m1) { state.missions.m1 = true; changed = true; }
+      if (gpreset === 'lens' && Math.abs(x0 - 20) <= 0.1 && !state.missions.m2) { state.missions.m2 = true; changed = true; }
+      if (gpreset === 'pop' && Math.abs(x0 - 24) <= 0.1 && !state.missions.m3) { state.missions.m3 = true; changed = true; }
+      if (changed) { saveState(); updateProgressUI(); }
+    }
+
+    function drawCurveLab() {
+      const canvas = document.getElementById('curveCanvas');
+      if (!canvas) return;
+      const wrap = canvas.parentElement;
+      const w = wrap.clientWidth, h = wrap.clientHeight;
+      if (!w || !h) return;
+
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const cfg = G_PRESETS[gpreset];
+      const x0 = Number(document.getElementById('slX0').value);
+      const y0 = cfg.f(x0);
+      const d0 = cfg.df(x0);
+
+      document.getElementById('lblSliderX').textContent = cfg.sliderLbl;
+      document.getElementById('valX0').textContent = fmt(x0, 2);
+      document.getElementById('roVal1').textContent = Number.isFinite(y0) ? `${fmt(y0, 2)} ${cfg.unit}`.trim() : 'Không XĐ';
+      document.getElementById('roVal2').textContent = Number.isFinite(d0) ? ((d0 > 0 ? '+' : '') + fmt(d0, 2)) : 'Không XĐ';
+      document.getElementById('roLbl3').textContent = cfg.lbl3;
+      document.getElementById('roMax').textContent = gpreset === 'pop' ? `${2023 + Math.round(x0)}` : cfg.maxTxt;
+      document.getElementById('roLbl4').textContent = cfg.lbl4;
+      document.getElementById('roMin').textContent = cfg.minTxt;
+      document.getElementById('simNote').textContent = cfg.note;
+      checkMissions(x0);
+
+      const bgCol = isDark ? '#090f1d' : '#f8fbff';
+      const gridCol = isDark ? 'rgba(148,163,184,0.12)' : 'rgba(15,23,42,0.08)';
+      const axisCol = isDark ? '#94a3b8' : '#475569';
+      const textCol = isDark ? '#cbd5e1' : '#334155';
+
+      ctx.fillStyle = bgCol;
+      ctx.fillRect(0, 0, w, h);
+
+      const showCableViz = (gpreset === 'cable');
+      const graphTop = showCableViz ? Math.floor(h * 0.42) : 24;
+      const padL = 52, padR = 20, padB = 30;
+      const gW = w - padL - padR;
+      const gH = h - graphTop - padB;
+
+      if (showCableViz) {
+        // Draw triangle A-B-C and moving point M on AB
+        const bx = 42, by = graphTop - 26;
+        const abPx = Math.min(260, w - 260);
+        const ax = bx + abPx, ay = by;
+        const cbPx = (4 / 10) * abPx;
+        const cxPt = bx, cyPt = by - cbPx;
+        const mxPt = bx + (x0 / 10) * abPx, myPt = by;
+
+        // Sea & Land shading
+        ctx.fillStyle = isDark ? 'rgba(14,165,233,0.12)' : 'rgba(14,165,233,0.10)';
+        ctx.fillRect(bx - 12, cyPt - 10, abPx + 24, cbPx + 10);
+
+        // Land segment MA (30tr/km)
+        ctx.strokeStyle = '#10b981'; ctx.lineWidth = 4;
+        ctx.beginPath(); ctx.moveTo(mxPt, myPt); ctx.lineTo(ax, ay); ctx.stroke();
+
+        // Sea cable CM (50tr/km)
+        ctx.strokeStyle = '#ea580c'; ctx.lineWidth = 3.5;
+        ctx.beginPath(); ctx.moveTo(cxPt, cyPt); ctx.lineTo(mxPt, myPt); ctx.stroke();
+
+        // CB shore normal
+        ctx.setLineDash([4, 3]); ctx.strokeStyle = axisCol; ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.moveTo(cxPt, cyPt); ctx.lineTo(bx, by); ctx.lineTo(mxPt, myPt); ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Points
+        [[cxPt, cyPt, 'C (Đảo)'], [bx, by, 'B'], [mxPt, myPt, 'M'], [ax, ay, 'A (Nhà máy)']].forEach(([px, py, lbl], idx) => {
+          ctx.fillStyle = idx === 2 ? '#ea580c' : '#0284c7';
+          ctx.beginPath(); ctx.arc(px, py, 5, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+          ctx.font = 'bold 11.5px Segoe UI, sans-serif';
+          ctx.fillText(lbl, px - (idx === 3 ? 45 : 6), py + (idx === 0 ? -8 : 16));
+        });
+
+        const tx = ax + 24;
+        if (tx + 140 < w) {
+          ctx.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+          ctx.font = 'bold 13px Segoe UI, sans-serif';
+          ctx.fillText('Mô hình kéo dây điện (Bài 1.46)', tx, 36);
+          ctx.fillStyle = textCol; ctx.font = '12.5px Segoe UI, sans-serif';
+          ctx.fillText(`• Biển CM = √(${fmt(x0,1)}²+16) = ${fmt(Math.sqrt(x0*x0+16),2)} km`, tx, 60);
+          ctx.fillText(`• Đất liền MA = ${fmt(10-x0, 2)} km`, tx, 82);
+          ctx.fillStyle = Math.abs(x0 - 3) < 0.05 ? '#059669' : '#0284c7';
+          ctx.font = 'bold 13px Segoe UI, sans-serif';
+          ctx.fillText(`• Tổng chi phí = ${fmt(y0, 2)} triệu${Math.abs(x0 - 3) < 0.05 ? ' ★ TỐI THIỂU!' : ''}`, tx, 106);
+        }
+      }
+
+      const mx = x => padL + ((x - cfg.xmin) / (cfg.xmax - cfg.xmin)) * gW;
+      const my = y => graphTop + ((cfg.ymax - y) / (cfg.ymax - cfg.ymin)) * gH;
+
+      // Grid
+      ctx.strokeStyle = gridCol; ctx.lineWidth = 1;
+      for (let i = 0; i <= 5; i++) {
+        const gy = graphTop + (i / 5) * gH;
+        ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(w - padR, gy); ctx.stroke();
+      }
+      ctx.strokeStyle = axisCol; ctx.lineWidth = 1.4;
+      const py0 = (cfg.ymin <= 0 && cfg.ymax >= 0) ? my(0) : (graphTop + gH);
+      ctx.beginPath(); ctx.moveTo(padL, py0); ctx.lineTo(w - padR, py0); ctx.stroke();
+      const px0Axis = (cfg.xmin <= 0 && cfg.xmax >= 0) ? mx(0) : padL;
+      ctx.beginPath(); ctx.moveTo(px0Axis, graphTop); ctx.lineTo(px0Axis, graphTop + gH); ctx.stroke();
+
+      ctx.fillStyle = isDark ? '#7dd3fc' : '#0369a1';
+      ctx.font = 'bold 12px Segoe UI, sans-serif';
+      ctx.fillText(cfg.name, padL + 8, graphTop + 15);
+
+      ctx.save();
+      ctx.beginPath(); ctx.rect(padL, graphTop, gW, gH); ctx.clip();
+
+      // Asymptotes (dashed rose/emerald)
+      if (cfg.vAsym !== null) {
+        const vx = mx(cfg.vAsym);
+        ctx.setLineDash([6, 4]); ctx.strokeStyle = '#e11d48'; ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.moveTo(vx, graphTop); ctx.lineTo(vx, graphTop + gH); ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      if (cfg.hAsym !== null) {
+        const hy = my(cfg.hAsym);
+        ctx.setLineDash([6, 4]); ctx.strokeStyle = '#10b981'; ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.moveTo(padL, hy); ctx.lineTo(w - padR, hy); ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      if (cfg.oAsym) {
+        const { a, b } = cfg.oAsym;
+        ctx.setLineDash([6, 4]); ctx.strokeStyle = '#8b5cf6'; ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.moveTo(mx(cfg.xmin), my(a * cfg.xmin + b));
+        ctx.lineTo(mx(cfg.xmax), my(a * cfg.xmax + b));
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+
+      // Curve
+      ctx.strokeStyle = isDark ? '#38bdf8' : '#0284c7';
+      ctx.lineWidth = 2.8;
+      ctx.beginPath();
+      let prevY = null;
+      const steps = 320;
+      for (let i = 0; i <= steps; i++) {
+        const x = cfg.xmin + (i / steps) * (cfg.xmax - cfg.xmin);
+        const y = cfg.f(x);
+        if (!Number.isFinite(y) || y < cfg.ymin - 20 || y > cfg.ymax + 20) { prevY = null; continue; }
+        const px = mx(x), py = my(y);
+        if (prevY === null || Math.abs(y - prevY) > (cfg.ymax - cfg.ymin) * 0.45) {
+          ctx.moveTo(px, py);
+        } else {
+          ctx.lineTo(px, py);
+        }
+        prevY = y;
+      }
+      ctx.stroke();
+
+      // Optimal / Key point
+      if (cfg.optX !== null && Number.isFinite(cfg.f(cfg.optX))) {
+        const ox = mx(cfg.optX), oy = my(cfg.f(cfg.optX));
+        ctx.fillStyle = '#10b981';
+        ctx.beginPath(); ctx.arc(ox, oy, 5.5, 0, Math.PI * 2); ctx.fill();
+      }
+
+      // Current slider point
+      if (Number.isFinite(y0)) {
+        const cx = mx(x0), cy = my(y0);
+        ctx.fillStyle = '#ea580c';
+        ctx.beginPath(); ctx.arc(cx, cy, 6.5, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.stroke();
+      }
+      ctx.restore();
+
+      ctx.fillStyle = textCol; ctx.font = '11px Segoe UI, sans-serif';
+      ctx.fillText(fmt(cfg.slMin, 1), padL + 2, graphTop + gH + 16);
+      ctx.fillText(fmt(cfg.slMax, 1), w - padR - 26, graphTop + gH + 16);
+    }
+
+    /* =====================================================================
+       VIEW 5: 5 VÍ DỤ GIẢI CHI TIẾT (GỢI Ý THEO TẦNG)
+       ===================================================================== */
+    const EXAMPLES_DATA = [
+      {
+        title: 'Ví dụ 1 (SGK Bài 1.40d · Trang 43) · Chiều biến thiên & cực trị hàm phân thức 2/1',
+        prob: 'Xét chiều biến thiên và tìm các cực trị (nếu có) của hàm số $y = \\dfrac{x^2 + 2x + 2}{x + 1}$.',
+        h1: 'Tập xác định $D = \\mathbb{R} \\setminus \\{-1\\}$. Tách tử theo mẫu: $y = x + 1 + \\dfrac{1}{x + 1}$.',
+        h2: 'Tính đạo hàm $y\' = 1 - \\dfrac{1}{(x + 1)^2} = \\dfrac{x(x + 2)}{(x + 1)^2}$. Giải $y\' = 0$.',
+        sol: '• $y\' = 0 \\Leftrightarrow x = 0$ hoặc $x = -2$.<br/>• Bảng xét dấu $y\'$: dương trên $(-\\infty; -2)$ và $(0; +\\infty)$; âm trên $(-2; -1)$ và $(-1; 0)$.<br/>• <b>Kết luận:</b> Hàm số đạt <b>cực đại</b> $y_{\\text{CĐ}} = -2$ tại $x = -2$ và đạt <b>cực tiểu</b> $y_{\\text{CT}} = 2$ tại $x = 0$.'
+      },
+      {
+        title: 'Ví dụ 2 (SGK Bài 1.42b · Trang 44) · Tìm tiệm cận đứng và tiệm cận xiên',
+        prob: 'Tìm các tiệm cận của đồ thị hàm số $y = \\dfrac{x^2 + 2x - 1}{2x - 1}$.',
+        h1: 'Tập xác định $D = \\mathbb{R} \\setminus \\{\\frac{1}{2}\\}$. Kiểm tra giới hạn khi $x \\to \\frac{1}{2}^{\\pm}$ để tìm tiệm cận đứng.',
+        h2: 'Chia đa thức tử cho mẫu: $x^2 + 2x - 1 = (2x - 1)\\left(\\dfrac{1}{2}x + \\dfrac{5}{4}\\right) + \\dfrac{1}{4}$.',
+        sol: '• $\\lim\\limits_{x \\to \\frac{1}{2}^+} y = +\\infty$, $\\lim\\limits_{x \\to \\frac{1}{2}^-} y = -\\infty \\Rightarrow$ <b>Tiệm cận đứng:</b> $x = \\dfrac{1}{2}$.<br/>• Viết $y = \\dfrac{1}{2}x + \\dfrac{5}{4} + \\dfrac{1/4}{2x - 1}$. Vì $\\lim\\limits_{x \\to \\pm\\infty} \\dfrac{1/4}{2x - 1} = 0 \\Rightarrow$ <b>Tiệm cận xiên:</b> $y = \\dfrac{1}{2}x + \\dfrac{5}{4}$.'
+      },
+      {
+        title: 'Ví dụ 3 (SGK Bài 1.43c · Trang 44) · Khảo sát sự biến thiên và vẽ đồ thị',
+        prob: 'Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\dfrac{x^2 - 2x}{x - 1}$.',
+        h1: 'TXĐ: $D = \\mathbb{R} \\setminus \\{1\\}$. Tách $y = x - 1 - \\dfrac{1}{x - 1}$ để tính nhanh đạo hàm và tiệm cận.',
+        h2: 'Tính $y\' = 1 + \\dfrac{1}{(x - 1)^2} > 0\\;\\forall x \\ne 1$. Xác định TCĐ $x = 1$ và TCX $y = x - 1$.',
+        sol: '• Hàm số luôn <b>đồng biến</b> trên $(-\\infty; 1)$ và $(1; +\\infty)$, không có cực trị.<br/>• TCĐ: $x = 1$, TCX: $y = x - 1$, tâm đối xứng $I(1; 0)$.<br/>• Đồ thị cắt $Ox$ tại $(0; 0)$ và $(2; 0)$.'
+      },
+      {
+        title: 'Ví dụ 4 (SGK Bài 1.44 · Trang 44) · Thấu kính hội tụ $\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{f}$',
+        prob: 'Cho hệ thức thấu kính hội tụ $\\dfrac{1}{p} + \\dfrac{1}{q} = \\dfrac{1}{f}$ ($p \\in (f; +\\infty)$). Viết $q = g(p)$, tính $\\lim\\limits_{p\\to +\\infty} g(p)$, $\\lim\\limits_{p\\to f^+} g(p)$ và nêu ý nghĩa.',
+        h1: 'Từ $\\dfrac{1}{q} = \\dfrac{1}{f} - \\dfrac{1}{p} = \\dfrac{p - f}{fp}$, suy ra công thức $q = g(p)$.',
+        h2: 'Tính $g\'(p) = \\dfrac{-f^2}{(p - f)^2} < 0$ trên $(f; +\\infty)$ để lập bảng biến thiên.',
+        sol: '• $q = g(p) = \\dfrac{fp}{p - f}$ ($p > f$).<br/>• $\\lim\\limits_{p\\to +\\infty} g(p) = f$ (khi vật ở rất xa thấu kính, ảnh tạo ra nằm sát tiêu điểm ảnh $F\'$).<br/>• $\\lim\\limits_{p\\to f^+} g(p) = +\\infty$ (khi vật tiến lại gần tiêu điểm $F$, ảnh lùi ra xa vô cùng).'
+      },
+      {
+        title: 'Ví dụ 5 (SGK Bài 1.46 · Trang 44) · Đường dây điện từ nhà máy $A$ ra đảo $C$',
+        prob: 'Khoảng cách từ đảo $C$ đến bờ biển $AB$ là $CB = 4\\text{ km}$, $AB = 10\\text{ km}$. Chi phí lắp đặt $1\\text{ km}$ dây trên biển là $50$ triệu đồng, trên đất liền là $30$ triệu đồng. Xác định $M \\in AB$ để tổng chi phí nhỏ nhất.',
+        h1: 'Đặt $BM = x$ ($0 \\le x \\le 10$). Khi đó $CM = \\sqrt{x^2 + 16}$ và $AM = 10 - x$.',
+        h2: 'Tổng chi phí $C(x) = 50\\sqrt{x^2 + 16} + 30(10 - x)$. Giải $C\'(x) = \\dfrac{50x}{\\sqrt{x^2 + 16}} - 30 = 0$.',
+        sol: '• $5x = 3\\sqrt{x^2 + 16} \\Leftrightarrow 25x^2 = 9x^2 + 144 \\Leftrightarrow x = 3\\text{ km}$ (nhận vì $0 \\le 3 \\le 10$).<br/>• So sánh: $C(0) = 500$, $C(3) = 460$, $C(10) = 50\\sqrt{116} \\approx 538{,}52$ triệu.<br/>• <b>Kết luận:</b> Đặt $M$ trên $AB$ cách $B$ là $3\\text{ km}$ (cách $A$ là $7\\text{ km}$) để chi phí nhỏ nhất là $460$ triệu đồng.'
+      }
+    ];
+
+    function renderExamples() {
+      const box = document.getElementById('examplesContainer');
+      box.innerHTML = EXAMPLES_DATA.map((ex, i) => `
+        <article class="glass-card ex-card">
+          <div class="ex-title">${ex.title}</div>
+          <div class="ex-prob">${ex.prob}</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-${i}" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-${i}" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-${i}" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-${i}" class="hint-box hidden"><b>Gợi ý 1:</b> ${ex.h1}</div>
+          <div id="h2-${i}" class="hint-box hidden"><b>Gợi ý 2:</b> ${ex.h2}</div>
+          <div id="sol-${i}" class="ex-sol hidden">${ex.sol}</div>
+        </article>
+      `).join('');
+      box.querySelectorAll('[data-ex-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.exToggle);
+          target.classList.toggle('hidden');
+          typesetEl(target);
+        });
+      });
+    }
+
+    /* =====================================================================
+       VIEW 6: LUYỆN PHẢN XẠ NHANH (INFINITE DRILL CHƯƠNG I)
+       ===================================================================== */
+    let currentDrillCat = 'all';
+    let currentDrill = null;
+    let drillAnswered = false;
+    function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function generateDrillQuestion(cat) {
+      const cats = ['mono_ext', 'maxmin', 'asym', 'graph_trap'];
+      const chosen = cat === 'all' ? cats[randInt(0, cats.length - 1)] : cat;
+
+      if (chosen === 'mono_ext') {
+        const k = randInt(1, 3);
+        const c = randInt(-4, 5);
+        const askMax = Math.random() < 0.5;
+        // y = x^3 - 3k^2 x + c -> CĐ tại -k, CT tại k
+        const xOpt = askMax ? -k : k;
+        const yOpt = xOpt * xOpt * xOpt - 3 * k * k * xOpt + c;
+        const yOther = (-xOpt) * (-xOpt) * (-xOpt) - 3 * k * k * (-xOpt) + c;
+        const ans = `$${yOpt}$`;
+        const pool = new Set([ans, `$${yOther}$`, `$${yOpt + 2}$`, `$${yOpt - 2}$`]);
+        while (pool.size < 4) pool.add(`$${yOpt + pool.size + 3}$`);
+        const opts = shuffle(Array.from(pool));
+        const cStr = c > 0 ? `+ ${c}` : (c < 0 ? `- ${-c}` : '');
+        return {
+          prompt: `Giá trị <b>${askMax ? 'cực đại' : 'cực tiểu'}</b> của hàm số $y = x^3 - ${3 * k * k}x ${cStr}$ là:`,
+          options: opts,
+          correctIdx: opts.indexOf(ans),
+          exp: `$y\' = 3x^2 - ${3 * k * k} = 0 \\Leftrightarrow x = \\pm ${k}$. Hàm đạt ${askMax ? 'cực đại' : 'cực tiểu'} tại $x = ${xOpt} \\Rightarrow y = ${yOpt}$.`
+        };
+      }
+
+      if (chosen === 'maxmin') {
+        const p = randInt(1, 3);
+        const a = randInt(1, 4);
+        let b = randInt(-3, 4);
+        if (b === a * p) b += 1;
+        const f = x => (a * x + b) / (x + p);
+        const v0 = f(0), v2 = f(2);
+        const askMax = Math.random() < 0.5;
+        const target = askMax ? Math.max(v0, v2) : Math.min(v0, v2);
+        const other = askMax ? Math.min(v0, v2) : Math.max(v0, v2);
+        const fStr = val => (Math.abs(val - Math.round(val)) < 1e-6) ? String(Math.round(val)) : val.toFixed(2).replace('.', ',');
+        const ans = fStr(target);
+        const pool = new Set([ans, fStr(other), fStr(target + 1), fStr(target - 1)]);
+        while (pool.size < 4) pool.add(fStr(target + pool.size + 1));
+        const opts = shuffle(Array.from(pool));
+        const bStr = b > 0 ? `+ ${b}` : (b < 0 ? `- ${-b}` : '');
+        const aStr = a === 1 ? '' : String(a);
+        return {
+          prompt: `Tìm <b>${askMax ? 'GTLN' : 'GTNN'}</b> của $y = \\dfrac{${aStr}x ${bStr}}{x + ${p}}$ trên đoạn $[0; 2]$.`,
+          options: opts,
+          correctIdx: opts.indexOf(ans),
+          exp: `Hàm số đơn điệu trên $[0; 2]$ (vì $-${p} \\notin [0; 2]$). So sánh $y(0) = ${fStr(v0)}$ và $y(2) = ${fStr(v2)}$.`
+        };
+      }
+
+      if (chosen === 'asym') {
+        const a = randInt(1, 3);
+        const b = randInt(1, 4);
+        const c = randInt(-3, 3);
+        // y = (x^2 + bx + c) / (x + a) = x + (b - a) + ...
+        const slope = 1;
+        const intercept = b - a;
+        const fmtLine = (m, k) => {
+          const mStr = m === 1 ? 'x' : `${m}x`;
+          if (k === 0) return `$y = ${mStr}$`;
+          return k > 0 ? `$y = ${mStr} + ${k}$` : `$y = ${mStr} - ${-k}$`;
+        };
+        const ans = fmtLine(slope, intercept);
+        const pool = new Set([ans, fmtLine(slope, intercept + 2), fmtLine(slope, intercept - 1), `$y = ${a}$`]);
+        while (pool.size < 4) pool.add(fmtLine(slope, intercept + pool.size + 3));
+        const opts = shuffle(Array.from(pool));
+        const cStr = c > 0 ? `+ ${c}` : (c < 0 ? `- ${-c}` : '');
+        return {
+          prompt: `Tiệm cận xiên của đồ thị hàm số $y = \\dfrac{x^2 + ${b}x ${cStr}}{x + ${a}}$ là:`,
+          options: opts,
+          correctIdx: opts.indexOf(ans),
+          exp: `Chia tử cho mẫu: $\\dfrac{x^2 + ${b}x ${cStr}}{x + ${a}} = x ${intercept >= 0 ? '+ ' + intercept : '- ' + (-intercept)} + \\dfrac{r}{x + ${a}}$. Vậy TCX là ${ans}.`
+        };
+      }
+
+      // graph_trap
+      const x0 = randInt(1, 5);
+      const ans = `Đồ thị có tiệm cận ngang $y = ${x0}$`;
+      const opts = shuffle([
+        ans,
+        `Đồ thị có tiệm cận đứng $x = ${x0}$`,
+        `Đồ thị có tiệm cận ngang $x = ${x0}$`,
+        `Hàm số đạt cực đại tại $x = ${x0}$`
+      ]);
+      return {
+        prompt: `Cho hàm số $y = f(x)$ thoả mãn $\\lim\\limits_{x\\to -\\infty} f(x) = ${x0}$ và $\\lim\\limits_{x\\to +\\infty} f(x) = ${x0}$. Khẳng định nào đúng?`,
+        options: opts,
+        correctIdx: opts.indexOf(ans),
+        exp: `Khi $x \\to \\pm\\infty$ mà $f(x) \\to ${x0}$ thì đường thẳng nằm ngang $y = ${x0}$ là tiệm cận ngang (tương tự Bài 1.35 SGK).`
+      };
+    }
+
+    function renderDrill() {
+      currentDrill = generateDrillQuestion(currentDrillCat);
+      drillAnswered = false;
+      document.getElementById('drillScorePill').textContent = `Đúng: ${state.drillCorrect} / ${state.drillTotal}`;
+      document.getElementById('drillStreakPill').textContent = `🔥 Chuỗi: ${state.streak}`;
+
+      const stage = document.getElementById('drillStage');
+      stage.innerHTML = `
+        <div class="q-prompt">${currentDrill.prompt}</div>
+        <div class="opt-grid">
+          ${currentDrill.options.map((op, idx) =>
+            `<button class="opt-btn" data-dopt="${idx}" type="button"><b>${String.fromCharCode(65 + idx)}.</b> ${op}</button>`
+          ).join('')}
+        </div>
+        <div id="drillExp" class="ex-sol hidden"></div>
+      `;
+      stage.querySelectorAll('[data-dopt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (drillAnswered) return;
+          drillAnswered = true;
+          const idx = Number(btn.dataset.dopt);
+          const ok = idx === currentDrill.correctIdx;
+          state.drillTotal += 1;
+          if (ok) state.drillCorrect += 1;
+          recordAnswer(ok);
+          stage.querySelectorAll('[data-dopt]').forEach(b => {
+            const bi = Number(b.dataset.dopt);
+            if (bi === currentDrill.correctIdx) b.classList.add('correct');
+            else if (bi === idx && !ok) b.classList.add('wrong');
+          });
+          const exp = document.getElementById('drillExp');
+          exp.innerHTML = (ok ? '<b>✅ Chính xác!</b> ' : '<b>❌ Chưa đúng!</b> ') + currentDrill.exp;
+          exp.classList.remove('hidden');
+          document.getElementById('drillScorePill').textContent = `Đúng: ${state.drillCorrect} / ${state.drillTotal}`;
+          document.getElementById('drillStreakPill').textContent = `🔥 Chuỗi: ${state.streak}`;
+          typesetEl(exp);
+        });
+      });
+      typesetEl(stage);
+    }
+
+    /* =====================================================================
+       VIEW 7: BÀI TẬP RÈN LUYỆN (6 CÂU TỪ BÀI TẬP CUỐI CHƯƠNG I)
+       ===================================================================== */
+    const PRACTICE_QS = [
+      {
+        id: 'p1',
+        q: 'Câu 1 (SGK Bài 1.30 · Tr. 42). Cho hàm số $y = f(x)$ có đạo hàm trên khoảng $(a; b)$. Phát biểu nào sau đây là đúng?',
+        opts: [
+          'Nếu $f\'(x) \\ge 0\\;\\forall x \\in (a; b)$ thì $f$ đồng biến trên $(a; b)$.',
+          'Nếu $f\'(x) > 0\\;\\forall x \\in (a; b)$ thì $f$ đồng biến trên $(a; b)$.',
+          '$f$ đồng biến trên $(a; b) \\Leftrightarrow f\'(x) \\ge 0\\;\\forall x \\in (a; b)$.',
+          '$f$ đồng biến trên $(a; b) \\Leftrightarrow f\'(x) > 0\\;\\forall x \\in (a; b)$.'
+        ],
+        ans: 1,
+        exp: 'Đáp án B đúng. Câu A, C sai vì thiếu điều kiện $f\'(x) = 0$ tại chỉ hữu hạn điểm; câu D sai chiều thuận (ví dụ $y = x^3$).'
+      },
+      {
+        id: 'p2',
+        q: 'Câu 2 (SGK Bài 1.33 · Tr. 42). Giá trị cực tiểu của hàm số $y = x^2\\ln x$ là:',
+        opts: ['$\\dfrac{1}{e}$', '$-\\dfrac{1}{e}$', '$-\\dfrac{1}{2e}$', '$\\dfrac{1}{2e}$'],
+        ans: 2,
+        exp: '$y\' = x(2\\ln x + 1) = 0 \\Leftrightarrow x = e^{-1/2}$. Thay vào được $y_{\\text{CT}} = e^{-1}\\left(-\\dfrac{1}{2}\\right) = -\\dfrac{1}{2e}$.'
+      },
+      {
+        id: 'p3',
+        q: 'Câu 3 (SGK Bài 1.34 · Tr. 42). Giá trị lớn nhất của hàm số $y = (x - 2)^2 \\cdot e^x$ trên đoạn $[1; 3]$ là:',
+        opts: ['$0$', '$e^3$', '$e^4$', '$e$'],
+        ans: 1,
+        exp: '$y\' = x(x - 2)e^x = 0 \\Leftrightarrow x = 2 \\in (1; 3)$. So sánh $y(1) = e$, $y(2) = 0$, $y(3) = e^3 \\Rightarrow \\max = e^3$.'
+      },
+      {
+        id: 'p4',
+        q: 'Câu 4 (SGK Bài 1.35 · Tr. 42). Cho $\\lim\\limits_{x\\to 2^+} f(x) = 1$, $\\lim\\limits_{x\\to 2^-} f(x) = 1$, $\\lim\\limits_{x\\to -\\infty} f(x) = 2$ và $\\lim\\limits_{x\\to +\\infty} f(x) = 2$. Khẳng định nào đúng?',
+        opts: [
+          'Đường thẳng $x = 2$ là tiệm cận đứng.',
+          'Đường thẳng $y = 2$ là tiệm cận ngang.',
+          'Đường thẳng $y = 1$ là tiệm cận ngang.',
+          'Đường thẳng $x = 2$ là tiệm cận ngang.'
+        ],
+        ans: 1,
+        exp: 'Vì $\\lim\\limits_{x\\to \\pm\\infty} f(x) = 2$ nên $y = 2$ là tiệm cận ngang; tại $x = 2$ hai giới hạn đều hữu hạn nên không phải tiệm cận đứng.'
+      },
+      {
+        id: 'p5',
+        q: 'Câu 5 (SGK Bài 1.36 · Tr. 42). Tiệm cận xiên của đồ thị hàm số $y = \\dfrac{x^2 + 2x - 2}{x + 2}$ là:',
+        opts: ['$y = -2$', '$y = 1$', '$y = x + 2$', '$y = x$'],
+        ans: 3,
+        exp: 'Ta có $y = \\dfrac{x(x + 2) - 2}{x + 2} = x - \\dfrac{2}{x + 2}$, nên tiệm cận xiên là $y = x$.'
+      },
+      {
+        id: 'p6',
+        q: 'Câu 6 (SGK Bài 1.39 · Tr. 43). Đồ thị Hình 1.38 (TCĐ $x = -1$, TCX $y = x$, qua $(0; 1)$ và $(-2; -3)$) là đồ thị của hàm số:',
+        opts: [
+          '$y = x - \\dfrac{1}{x + 1}$',
+          '$y = \\dfrac{2x + 1}{x + 1}$',
+          '$y = \\dfrac{x^2 - x + 1}{x + 1}$',
+          '$y = \\dfrac{x^2 + x + 1}{x + 1}$'
+        ],
+        ans: 3,
+        exp: '$y = \\dfrac{x^2 + x + 1}{x + 1} = x + \\dfrac{1}{x + 1}$ có TCĐ $x = -1$, TCX $y = x$, và đi qua $(0; 1)$. '
+      }
+    ];
+
+    function renderPractice() {
+      const box = document.getElementById('pracContainer');
+      box.innerHTML = PRACTICE_QS.map(item => {
+        const chosen = state.pracChosen[item.id];
+        const hasAns = chosen !== undefined;
+        return `
+          <article class="glass-card q-card">
+            <div class="q-prompt">${item.q}</div>
+            <div class="opt-grid">
+              ${item.opts.map((op, oi) => {
+                let cls = 'opt-btn';
+                if (hasAns) {
+                  if (oi === item.ans) cls += ' correct';
+                  else if (oi === chosen) cls += ' wrong';
+                }
+                return `<button class="${cls}" data-pq="${item.id}" data-po="${oi}" type="button"><b>${String.fromCharCode(65 + oi)}.</b> ${op}</button>`;
+              }).join('')}
+            </div>
+            <div class="ex-sol${hasAns ? '' : ' hidden'}"><b>Lời giải:</b> ${item.exp}</div>
+          </article>
+        `;
+      }).join('');
+      box.querySelectorAll('[data-pq]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pid = btn.dataset.pq;
+          if (state.pracChosen[pid] !== undefined) return;
+          const oi = Number(btn.dataset.po);
+          const item = PRACTICE_QS.find(x => x.id === pid);
+          state.pracChosen[pid] = oi;
+          recordAnswer(oi === item.ans);
+          renderPractice();
+          typesetEl(box);
+        });
+      });
+    }
+
+    /* =====================================================================
+       VIEW 8: TỪ VỰNG (TIẾNG ANH + IPA + 🔊 EN + TIẾNG VIỆT DẠNG CHỮ)
+       ===================================================================== */
+    const VOCAB = [
+      { en: 'Monotonicity', ipa: '/ˌmɒn.ə.təˈnɪs.ə.ti/', vi: 'Tính đơn điệu', def: 'Tính chất hàm số luôn đồng biến (tăng) hoặc luôn nghịch biến (giảm) trên một khoảng K.' },
+      { en: 'Local Extremum', ipa: '/ˈləʊ.kəl ɪkˈstriː.məm/', vi: 'Cực trị của hàm số', def: 'Giá trị cực đại hoặc cực tiểu mà hàm số đạt được trong một lân cận của điểm x₀.' },
+      { en: 'Global Maximum', ipa: '/ˈɡləʊ.bəl ˈmæk.sɪ.məm/', vi: 'Giá trị lớn nhất (GTLN)', def: 'Giá trị lớn hơn hoặc bằng mọi f(x) trên tập xác định D và đạt được tại ít nhất một x₀ ∈ D.' },
+      { en: 'Global Minimum', ipa: '/ˈɡləʊ.bəl ˈmɪn.ɪ.məm/', vi: 'Giá trị nhỏ nhất (GTNN)', def: 'Giá trị nhỏ hơn hoặc bằng mọi f(x) trên tập xác định D và đạt được tại ít nhất một x₀ ∈ D.' },
+      { en: 'Horizontal Asymptote', ipa: '/ˌhɒr.ɪˈzɒn.təl ˈæs.ɪm.təʊt/', vi: 'Tiệm cận ngang', def: 'Đường thẳng nằm ngang y = y₀ mà đồ thị tiến sát khi x → +∞ hoặc x → −∞.' },
+      { en: 'Vertical Asymptote', ipa: '/ˈvɜː.tɪ.kəl ˈæs.ɪm.təʊt/', vi: 'Tiệm cận đứng', def: 'Đường thẳng đứng x = x₀ khi ít nhất một giới hạn một bên tại x₀ bằng +∞ hoặc −∞.' },
+      { en: 'Oblique Asymptote', ipa: '/əˈbliːk ˈæs.ɪm.təʊt/', vi: 'Tiệm cận xiên', def: 'Đường thẳng y = ax + b (a ≠ 0) mà khoảng cách từ đồ thị tới nó dần về 0 khi x → ±∞.' },
+      { en: 'Variation Table', ipa: '/ˌveə.riˈeɪ.ʃən ˈteɪ.bəl/', vi: 'Bảng biến thiên', def: 'Bảng tóm tắt tập xác định, dấu đạo hàm f\'(x), chiều biến thiên, cực trị và các giới hạn.' },
+      { en: 'Center of Symmetry', ipa: '/ˈsen.tər əv ˈsɪm.ə.tri/', vi: 'Tâm đối xứng', def: 'Điểm uốn của đồ thị bậc 3 hoặc giao điểm hai tiệm cận của đồ thị hàm phân thức.' },
+      { en: 'Converging Lens', ipa: '/kənˈvɜː.dʒɪŋ lenz/', vi: 'Thấu kính hội tụ', def: 'Thấu kính quang học có tiêu cự f > 0 liên hệ khoảng cách vật–ảnh bởi 1/p + 1/q = 1/f.' },
+      { en: 'Focal Length', ipa: '/ˈfəʊ.kəl leŋθ/', vi: 'Tiêu cự', def: 'Khoảng cách từ quang tâm thấu kính đến tiêu điểm chính F (hoặc F\').' },
+      { en: 'Cost Minimization', ipa: '/kɒst ˌmɪn.ɪ.maɪˈzeɪ.ʃən/', vi: 'Tối thiểu hoá chi phí', def: 'Bài toán ứng dụng đạo hàm để tìm phương án thiết kế có tổng chi phí thấp nhất.' }
+    ];
+
+    function speakTextEn(text) {
+      if (!('speechSynthesis' in window)) {
+        document.getElementById('ttsNotice').style.display = 'block';
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+      } catch (e) {}
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-US';
+      u.volume = 1.0;
+      u.rate = 0.92;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const match = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+      if (match) u.voice = match;
+      window.speechSynthesis.speak(u);
+    }
+
+    function renderVocab() {
+      const grid = document.getElementById('vocabGrid');
+      grid.innerHTML = VOCAB.map((v, idx) => `
+        <article class="glass-card vocab-card">
+          <div class="vocab-en">${v.en}</div>
+          <div class="vocab-ipa">${v.ipa}</div>
+          <div class="vocab-vi">${v.vi}</div>
+          <div class="vocab-def">${v.def}</div>
+          <div class="tts-btns">
+            <button class="btn btn-dark btn-sm" data-tts-en="${idx}" type="button">🔊 EN</button>
+          </div>
+        </article>
+      `).join('');
+      grid.querySelectorAll('[data-tts-en]').forEach(b => {
+        b.addEventListener('click', () => speakTextEn(VOCAB[Number(b.dataset.ttsEn)].en));
+      });
+    }
+
+    /* =====================================================================
+       VIEW 9: ĐỀ ÔN TẬP 25 PHÚT (6 TN + 2 Đ/S + 4 TLN = 10 ĐIỂM)
+       ===================================================================== */
+    const EX_MC = [
+      { q: 'Câu 1 (SGK Bài 1.31 · Tr. 42). Hàm số nào sau đây nghịch biến trên $\\mathbb{R}$?', opts: ['$y = -x^3 + 3x^2 - 9x$', '$y = -x^3 + x + 1$', '$y = \\dfrac{x - 1}{x - 2}$', '$y = 2x^2 + 3x + 2$'], ans: 0, exp: '$y\' = -3x^2 + 6x - 9 = -3(x - 1)^2 - 6 < 0\\;\\forall x \\in \\mathbb{R}$.' },
+      { q: 'Câu 2 (SGK Bài 1.32 · Tr. 42). Hàm số nào dưới đây không có cực trị?', opts: ['$y = |x|$', '$y = x^4$', '$y = -x^3 + x$', '$y = \\dfrac{2x - 1}{x + 1}$'], ans: 3, exp: 'Hàm phân thức bậc 1/1 có $y\' = \\dfrac{3}{(x + 1)^2} > 0\\;\\forall x \\ne -1$ nên không có cực trị.' },
+      { q: 'Câu 3 (SGK Bài 1.33 · Tr. 42). Giá trị cực tiểu của hàm số $y = x^2\\ln x$ là:', opts: ['$\\dfrac{1}{e}$', '$-\\dfrac{1}{e}$', '$-\\dfrac{1}{2e}$', '$\\dfrac{1}{2e}$'], ans: 2, exp: '$y\' = x(2\\ln x + 1) = 0 \\Leftrightarrow x = e^{-1/2} \\Rightarrow y_{\\text{CT}} = -\\dfrac{1}{2e}$.' },
+      { q: 'Câu 4 (SGK Bài 1.34 · Tr. 42). Giá trị lớn nhất của $y = (x - 2)^2 e^x$ trên đoạn $[1; 3]$ là:', opts: ['$0$', '$e^3$', '$e^4$', '$e$'], ans: 1, exp: '$y(1) = e, y(2) = 0, y(3) = e^3 \\Rightarrow \\max = e^3$.' },
+      { q: 'Câu 5 (SGK Bài 1.37 · Tr. 43). Hàm số $y = f(x)$ xác định trên $\\mathbb{R}\\setminus\\{1; 3\\}$ có $\\lim_{x\\to 1^-} f(x) = -1$, $\\lim_{x\\to 1^+} f(x) = 7$, $\\lim_{x\\to 3^-} f(x) = +\\infty$, $\\lim_{x\\to -\\infty} f(x) = 1$, $\\lim_{x\\to +\\infty} f(x) = -1$. Khẳng định nào <b>sai</b>?', opts: ['Đường thẳng $y = 1$ là TCN', 'Đường thẳng $y = -1$ là TCN', 'Đường thẳng $x = 3$ là TCĐ', 'Đường thẳng $x = 1$ là TCĐ'], ans: 3, exp: 'Tại $x = 1$, các giới hạn một bên đều hữu hạn ($-1$ và $7$) nên $x = 1$ không phải tiệm cận đứng.' },
+      { q: 'Câu 6 (SGK Bài 1.38 · Tr. 43). Đồ thị Hình 1.37 có TCĐ $x = -1$, TCN $y = 2$, cắt $Oy$ tại $(0; 1)$ là đồ thị của hàm số:', opts: ['$y = \\dfrac{x + 2}{x + 1}$', '$y = \\dfrac{2x + 1}{x + 1}$', '$y = \\dfrac{x - 1}{x + 1}$', '$y = \\dfrac{x + 3}{1 - x}$'], ans: 1, exp: 'Với $y = \\dfrac{2x + 1}{x + 1}$: TCĐ $x = -1$, TCN $y = 2$, tại $x = 0$ thì $y = 1$.' }
+    ];
+
+    const EX_TF = [
+      {
+        q: 'Câu 7 (SGK Bài 1.44 · Trang 44). Một thấu kính hội tụ có tiêu cự $f > 0$. Khoảng cách $p > f$ từ vật đến thấu kính liên hệ với khoảng cách $q$ từ ảnh đến thấu kính bởi $\\dfrac{1}{p} + \\dfrac{1}{q} = \\dfrac{1}{f}$. Xét tính Đúng/Sai:',
+        items: [
+          { t: 'a) Công thức biểu diễn $q$ theo $p$ là $q = g(p) = \\dfrac{fp}{p - f}$ với $p \\in (f; +\\infty)$.', ans: true, exp: 'Đúng! $\\dfrac{1}{q} = \\dfrac{p - f}{fp} \\Rightarrow q = \\dfrac{fp}{p - f}$.' },
+          { t: 'b) $\\lim\\limits_{p\\to +\\infty} g(p) = f$ và $\\lim\\limits_{p\\to f^+} g(p) = +\\infty$.', ans: true, exp: 'Đúng! Đồ thị có TCN $q = f$ và TCĐ $p = f$.' },
+          { t: 'c) Hàm số $q = g(p)$ đồng biến trên khoảng $(f; +\\infty)$.', ans: false, exp: 'Sai! $g\'(p) = \\dfrac{-f^2}{(p - f)^2} < 0$ nên $g(p)$ nghịch biến trên $(f; +\\infty)$.' },
+          { t: 'd) Khi vật đặt rất xa thấu kính thì ảnh tiến dần về tiêu điểm $F\'$.', ans: true, exp: 'Đúng! $p \\to +\\infty \\Rightarrow q \\to f$.' }
+        ]
+      },
+      {
+        q: 'Câu 8 (SGK Bài 1.43c · Trang 44). Cho hàm số $y = \\dfrac{x^2 - 2x}{x - 1}$ có đồ thị $(C)$. Xét các mệnh đề:',
+        items: [
+          { t: 'a) Hàm số đồng biến trên các khoảng $(-\\infty; 1)$ và $(1; +\\infty)$.', ans: true, exp: 'Đúng! $y\' = 1 + \\dfrac{1}{(x - 1)^2} > 0\\;\\forall x \\ne 1$.' },
+          { t: 'b) Đồ thị $(C)$ có hai điểm cực trị.', ans: false, exp: 'Sai! Vì $y\' > 0$ mọi $x \\ne 1$ nên hàm số không có cực trị.' },
+          { t: 'c) Đồ thị $(C)$ nhận đường thẳng $y = x - 1$ làm tiệm cận xiên.', ans: true, exp: 'Đúng! $y = x - 1 - \\dfrac{1}{x - 1}$.' },
+          { t: 'd) Giao điểm hai đường tiệm cận của $(C)$ là $I(1; 0)$.', ans: true, exp: 'Đúng! Giao của $x = 1$ và $y = x - 1$ là $I(1; 0)$.' }
+        ]
+      }
+    ];
+
+    const EX_SA = [
+      { q: 'Câu 9 (SGK Bài 1.46 · Tr. 44). Nhà máy $A$, đảo $C$ cách bờ $AB$ là $CB = 4\\text{ km}$, $AB = 10\\text{ km}$. Chi phí $1\\text{ km}$ dây trên biển là $50$ triệu, trên đất liền là $30$ triệu. Tổng chi phí lắp đặt nhỏ nhất bằng bao nhiêu triệu đồng?', ans: 460, tol: 0.5, exp: '$C(x) = 50\\sqrt{x^2 + 16} + 30(10 - x)$ đạt min tại $x = 3\\text{ km}$ với $C(3) = 460$ triệu đồng.' },
+      { q: 'Câu 10 (SGK Bài 1.45a · Tr. 44). Dân số một quốc gia sau $t$ năm kể từ năm 2023 là $N(t) = 100e^{0{,}012t}$ (triệu người). Ước tính dân số năm 2030 (làm tròn đến hàng phần trăm, đơn vị triệu người) là:', ans: 108.76, tol: 0.05, exp: 'Năm 2030 ứng với $t = 7 \\Rightarrow N(7) = 100e^{0{,}084} \\approx 108{,}76$ triệu người.' },
+      { q: 'Câu 11 (SGK Bài 1.45c · Tr. 44). Với mô hình $N(t) = 100e^{0{,}012t}$, tốc độ tăng dân số đạt $1{,}6$ triệu người/năm sau khoảng bao nhiêu năm kể từ 2023 (làm tròn đến hàng đơn vị)?', ans: 24, tol: 0.5, exp: '$N\'(t) = 1{,}2e^{0{,}012t} = 1{,}6 \\Rightarrow t = \\dfrac{\\ln(4/3)}{0{,}012} \\approx 23{,}97 \\approx 24$ năm.' },
+      { q: 'Câu 12 (SGK Bài 1.40d · Tr. 43). Giá trị cực tiểu của hàm số $y = \\dfrac{x^2 + 2x + 2}{x + 1}$ bằng bao nhiêu?', ans: 2, tol: 0.02, exp: '$y\' = 1 - \\dfrac{1}{(x + 1)^2} = 0 \\Leftrightarrow x = 0$ (CT) hoặc $x = -2$ (CĐ). $y_{\\text{CT}} = y(0) = 2$.' }
+    ];
+
+    let examMode = 'real', examSubmitted = false;
+    let exMcAns = {}, exTfAns = {}, exSaAns = {};
+    let timerSec = 25 * 60, timerId = null;
+
+    function formatTimer(s) { return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; }
+
+    function renderExam() {
+      const box = document.getElementById('examContainer');
+      let html = '<h3 style="font-size:15px; font-weight:800; color:var(--sky-300);">PHẦN I. Trắc nghiệm nhiều lựa chọn (6 câu · 3,0 điểm)</h3>';
+      EX_MC.forEach((item, i) => {
+        const sel = exMcAns[i];
+        const showKey = examSubmitted || (examMode === 'practice' && sel !== undefined);
+        html += `<article class="glass-card q-card">
+          <div class="q-prompt">${item.q}</div>
+          <div class="opt-grid">
+            ${item.opts.map((op, oi) => {
+              let cls = 'opt-btn';
+              if (showKey) { if (oi === item.ans) cls += ' correct'; else if (oi === sel) cls += ' wrong'; }
+              else if (oi === sel) cls += ' selected';
+              return `<button class="${cls}" data-emc="${i}" data-eo="${oi}" type="button"><b>${String.fromCharCode(65 + oi)}.</b> ${op}</button>`;
+            }).join('')}
+          </div>
+          <div class="ex-sol${showKey ? '' : ' hidden'}"><b>Giải thích:</b> ${item.exp}</div>
+        </article>`;
+      });
+
+      html += '<h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN II. Trắc nghiệm Đúng / Sai (2 câu · 4,0 điểm)</h3>';
+      EX_TF.forEach((blk, bi) => {
+        html += `<article class="glass-card q-card"><div class="q-prompt">${blk.q}</div>`;
+        blk.items.forEach((it, ii) => {
+          const key = `${bi}_${ii}`, sel = exTfAns[key];
+          const showKey = examSubmitted || (examMode === 'practice' && sel !== undefined);
+          let rowCls = 'tf-row' + (showKey && sel !== undefined ? (sel === it.ans ? ' ok' : ' bad') : '');
+          html += `<div class="${rowCls}">
+            <div style="flex:1; font-size:14px;">${it.t}</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn${sel === true ? ' sel' : ''}" data-etf="${key}" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn${sel === false ? ' sel' : ''}" data-etf="${key}" data-val="0" type="button">Sai</button>
+            </div>
+          </div>`;
+          if (showKey) html += `<div style="font-size:12.5px; color:var(--text-sub); margin:4px 0 0 8px;">→ Đáp án: <b>${it.ans ? 'Đúng' : 'Sai'}</b>. ${it.exp}</div>`;
+        });
+        html += '</article>';
+      });
+
+      html += '<h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN III. Trả lời ngắn (4 câu · 3,0 điểm)</h3>';
+      EX_SA.forEach((item, i) => {
+        const val = exSaAns[i] || '';
+        html += `<article class="glass-card q-card">
+          <div class="q-prompt">${item.q}</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="${i}" type="text" value="${val}" placeholder="Nhập số..." ${examSubmitted ? 'disabled' : ''} />
+            ${examSubmitted ? `<span class="badge badge-alt">Đáp án chuẩn: ${fmt(item.ans, item.ans % 1 === 0 ? 0 : 2)}</span>` : ''}
+          </div>
+          <div class="ex-sol${examSubmitted ? '' : ' hidden'}"><b>Lời giải:</b> ${item.exp}</div>
+        </article>`;
+      });
+
+      box.innerHTML = html;
+      box.querySelectorAll('[data-emc]').forEach(b => b.addEventListener('click', () => {
+        if (examSubmitted) return;
+        const i = Number(b.dataset.emc), oi = Number(b.dataset.eo);
+        if (examMode === 'practice' && exMcAns[i] !== undefined) return;
+        exMcAns[i] = oi; renderExam();
+      }));
+      box.querySelectorAll('[data-etf]').forEach(b => b.addEventListener('click', () => {
+        if (examSubmitted) return;
+        const k = b.dataset.etf, v = b.dataset.val === '1';
+        if (examMode === 'practice' && exTfAns[k] !== undefined) return;
+        exTfAns[k] = v; renderExam();
+      }));
+      box.querySelectorAll('[data-esa]').forEach(inp => inp.addEventListener('input', () => { exSaAns[Number(inp.dataset.esa)] = inp.value; }));
+      typesetEl(box);
+    }
+
+    function submitExam() {
+      examSubmitted = true;
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      let s1 = 0, s2 = 0, s3 = 0;
+      EX_MC.forEach((it, i) => { if (exMcAns[i] === it.ans) s1 += 0.5; });
+      EX_TF.forEach((blk, bi) => {
+        let c = 0; blk.items.forEach((it, ii) => { if (exTfAns[`${bi}_${ii}`] === it.ans) c++; });
+        s2 += [0, 0.2, 0.5, 1.0, 2.0][c];
+      });
+      EX_SA.forEach((it, i) => {
+        const num = parseFloat(String(exSaAns[i] || '').replace(',', '.').trim());
+        if (Number.isFinite(num) && Math.abs(num - it.ans) <= it.tol) s3 += 0.75;
+      });
+      const total = Math.round((s1 + s2 + s3) * 100) / 100;
+      if (state.bestExamScore === null || total > state.bestExamScore) state.bestExamScore = total;
+      saveState(); updateProgressUI();
+      const banner = document.getElementById('scoreBanner');
+      banner.classList.remove('hidden');
+      banner.innerHTML = `
+        <div>
+          <div style="font-size:18px; font-weight:800; color:var(--emerald-300);">🎉 Điểm bài làm: ${fmt(total, 2)} / 10 điểm</div>
+          <div style="font-size:13px; color:var(--text-sub);">Phần I: ${fmt(s1, 2)}/3,0 · Phần II: ${fmt(s2, 2)}/4,0 · Phần III: ${fmt(s3, 2)}/3,0</div>
+        </div>
+        <button id="btnRetryFromBanner" class="btn btn-primary btn-sm" type="button">↺ Làm đề mới</button>
+      `;
+      document.getElementById('btnRetryFromBanner').addEventListener('click', resetExam);
+      renderExam();
+    }
+
+    function resetExam() {
+      examSubmitted = false; exMcAns = {}; exTfAns = {}; exSaAns = {};
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      timerSec = 25 * 60;
+      document.getElementById('timerDisplay').textContent = formatTimer(timerSec);
+      document.getElementById('btnStartTimer').textContent = '▶ Bắt đầu';
+      document.getElementById('scoreBanner').classList.add('hidden');
+      renderExam();
+    }
+
+    function buildSummaryHtml() {
+      return `
+        <h1>PHIẾU TÓM TẮT KIẾN THỨC TOÁN 12 (KNTT) · CHƯƠNG I · ÔN TẬP CUỐI CHƯƠNG</h1>
+        <p><b>Nội dung:</b> Bài tập cuối Chương I (SGK Trang 42–44 · Bài 1.30 – 1.46)</p>
+        <h2>1. Trọng tâm lý thuyết toàn Chương I</h2>
+        <ul>
+          <li><b>Đơn điệu &amp; Cực trị:</b> $f\'(x)$ đổi dấu qua $x_0$ tạo cực trị; cẩn thận điều kiện $f\'(x)=0$ tại hữu hạn điểm.</li>
+          <li><b>GTLN – GTNN:</b> Trên $[a;b]$ (hàm liên tục) so sánh $f(a), f(b), f(x_i)$; trên khoảng mở phải lập BBT.</li>
+          <li><b>Tiệm cận:</b> TCN $y = y_0$ ($x\\to\\pm\\infty$); TCĐ $x = x_0$; TCX $y = ax + b$ ($a \\ne 0$).</li>
+        </ul>
+        <h2>2. Đáp án nhanh Trắc nghiệm (1.30–1.39)</h2>
+        <p>1.30: <b>B</b> · 1.31: <b>A</b> · 1.32: <b>D</b> · 1.33: <b>C</b> · 1.34: <b>B</b> · 1.35: <b>B</b> · 1.36: <b>D</b> · 1.37: <b>D</b> · 1.38: <b>B</b> · 1.39: <b>D</b>.</p>
+        <h2>3. Kết quả trọng tâm Tự luận thực tiễn (1.44–1.46)</h2>
+        <ul>
+          <li><b>1.44 (Thấu kính):</b> $q = \\dfrac{fp}{p - f}$ ($p &gt; f$); $\\lim\\limits_{p\\to +\\infty} q = f$, $\\lim\\limits_{p\\to f^+} q = +\\infty$.</li>
+          <li><b>1.45 (Dân số):</b> $N(7) \\approx 108{,}763$ tr; $N(12) \\approx 115{,}488$ tr; $N\'(t) = 1{,}6$ vào năm $2047$.</li>
+          <li><b>1.46 (Dây điện ra đảo):</b> $BM = 3\\text{ km}$ cho tổng chi phí nhỏ nhất $C_{\\min} = 460$ triệu đồng.</li>
+        </ul>
+      `;
+    }
+
+    function downloadStandalonePrintHtml() {
+      const docHtml = `<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><title>Phiếu A4 - Toán 12 Cuối Chương I</title>
+      <script>window.MathJax={tex:{inlineMath:[['$','$']]}};<\/script>
+      <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"><\/script>
+      <style>body{font-family:"Segoe UI",Roboto,Arial,sans-serif;max-width:800px;margin:24px auto;padding:0 18px;color:#0f172a;line-height:1.6}h1{font-size:18px;color:#0369a1;border-bottom:2px solid #0284c7;padding-bottom:6px}h2{font-size:15px;color:#0f766e;margin-top:16px}</style>
+      </head><body>${buildSummaryHtml()}</body></html>`;
+      const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'phieu-tom-tat-toan-12-cuoi-chuong-1.html';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    }
+
+    function applyTheme(dark) {
+      isDark = dark;
+      document.body.classList.toggle('dark-theme', dark);
+      document.getElementById('btnLight').classList.toggle('active', !dark);
+      document.getElementById('btnDark').classList.toggle('active', dark);
+      drawCurveLab();
+    }
+
+    document.querySelectorAll('.sb-nav-btn').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
+    document.getElementById('btnPrevSection').addEventListener('click', () => { const i = VIEW_ORDER.indexOf(currentView); if (i > 0) switchView(VIEW_ORDER[i - 1]); });
+    document.getElementById('btnNextSection').addEventListener('click', () => { const i = VIEW_ORDER.indexOf(currentView); if (i < VIEW_ORDER.length - 1) switchView(VIEW_ORDER[i + 1]); });
+    document.getElementById('btnCollapseSidebar').addEventListener('click', () => {
+      document.body.classList.toggle('sidebar-collapsed');
+      document.getElementById('btnCollapseSidebar').textContent = document.body.classList.contains('sidebar-collapsed') ? '»' : '«';
+      setTimeout(drawCurveLab, 240);
+    });
+    document.getElementById('btnMobileMenu').addEventListener('click', () => {
+      document.body.classList.add('mobile-nav-open');
+      document.getElementById('sidebarBackdrop').classList.remove('hidden');
+    });
+    document.getElementById('sidebarBackdrop').addEventListener('click', () => {
+      document.body.classList.remove('mobile-nav-open');
+      document.getElementById('sidebarBackdrop').classList.add('hidden');
+    });
+    document.getElementById('btnLight').addEventListener('click', () => applyTheme(false));
+    document.getElementById('btnDark').addEventListener('click', () => applyTheme(true));
+    document.getElementById('btnMiniTheme').addEventListener('click', () => applyTheme(!isDark));
+
+    document.querySelectorAll('[data-sgk-rev]').forEach(b => b.addEventListener('click', () => {
+      const el = document.getElementById(b.dataset.sgkRev); el.classList.toggle('hidden'); typesetEl(el);
+    }));
+
+    document.querySelectorAll('.bug-step-btn').forEach(b => b.addEventListener('click', () => {
+      const idx = Number(b.dataset.bug);
+      const fb = document.getElementById('bugFeedback');
+      document.querySelectorAll('.bug-step-btn').forEach(x => x.classList.remove('ok', 'bad'));
+      if (idx === 1) {
+        b.classList.add('ok');
+        fb.innerHTML = '<b>✅ Chính xác! Bạn đã bắt đúng bẫy!</b> Nghiệm của mẫu $x = 1$ chỉ là điều kiện cần; phải tính giới hạn một bên mới kết luận được tiệm cận đứng (ở đây tử cũng bằng $0$ nên triệt tiêu hết)!';
+        state.trapSolved = true; recordAnswer(true);
+      } else {
+        b.classList.add('bad');
+        fb.innerHTML = '<b>❌ Bước này không sai!</b> Gợi ý: Kiểm tra lại bước kết luận vội vàng về tiệm cận đứng khi mới thấy mẫu bằng $0$.';
+        recordAnswer(false);
+      }
+      fb.classList.remove('hidden'); typesetEl(fb);
+    }));
+
+    document.querySelectorAll('.preset-btn').forEach(b => b.addEventListener('click', () => {
+      gpreset = b.dataset.gpreset;
+      document.querySelectorAll('.preset-btn').forEach(x => {
+        x.classList.toggle('btn-primary', x === b);
+        x.classList.toggle('btn-soft', x !== b);
+      });
+      const cfg = G_PRESETS[gpreset];
+      const sl = document.getElementById('slX0');
+      sl.min = cfg.slMin; sl.max = cfg.slMax; sl.step = cfg.slStep; sl.value = cfg.slInit;
+      drawCurveLab();
+    }));
+    document.getElementById('slX0').addEventListener('input', drawCurveLab);
+
+    document.querySelectorAll('.drill-cat').forEach(b => b.addEventListener('click', () => {
+      currentDrillCat = b.dataset.dcat;
+      document.querySelectorAll('.drill-cat').forEach(x => {
+        x.classList.toggle('btn-primary', x === b);
+        x.classList.toggle('btn-soft', x !== b);
+      });
+      renderDrill();
+    }));
+    document.getElementById('btnNextDrill').addEventListener('click', renderDrill);
+
+    document.getElementById('btnExamReal').addEventListener('click', () => { examMode = 'real'; document.getElementById('btnExamReal').classList.add('active'); document.getElementById('btnExamPractice').classList.remove('active'); renderExam(); });
+    document.getElementById('btnExamPractice').addEventListener('click', () => { examMode = 'practice'; document.getElementById('btnExamPractice').classList.add('active'); document.getElementById('btnExamReal').classList.remove('active'); renderExam(); });
+    document.getElementById('btnStartTimer').addEventListener('click', () => {
+      if (examSubmitted) return;
+      if (timerId) { clearInterval(timerId); timerId = null; document.getElementById('btnStartTimer').textContent = '▶ Tiếp tục'; }
+      else {
+        document.getElementById('btnStartTimer').textContent = '⏸ Tạm dừng';
+        timerId = setInterval(() => {
+          timerSec -= 1; document.getElementById('timerDisplay').textContent = formatTimer(Math.max(0, timerSec));
+          if (timerSec <= 0) submitExam();
+        }, 1000);
+      }
+    });
+    document.getElementById('btnResetExam').addEventListener('click', resetExam);
+    document.getElementById('btnSubmitExam').addEventListener('click', submitExam);
+
+    function openPdfModal() { const sheet = document.getElementById('printSheet'); sheet.innerHTML = buildSummaryHtml(); document.getElementById('pdfModal').classList.remove('hidden'); typesetEl(sheet); }
+    document.getElementById('btnExportPdf').addEventListener('click', openPdfModal);
+    document.getElementById('btnMiniPdf').addEventListener('click', openPdfModal);
+    document.getElementById('btnClosePdf').addEventListener('click', () => document.getElementById('pdfModal').classList.add('hidden'));
+    document.getElementById('btnDoPrint').addEventListener('click', () => window.print());
+    document.getElementById('btnDownloadPrintHtml').addEventListener('click', downloadStandalonePrintHtml);
+
+    document.getElementById('btnAskResetProg').addEventListener('click', () => document.getElementById('resetModal').classList.remove('hidden'));
+    document.getElementById('btnCancelReset').addEventListener('click', () => document.getElementById('resetModal').classList.add('hidden'));
+    document.getElementById('btnConfirmReset').addEventListener('click', () => {
+      state = defaultState(); saveState(); document.getElementById('resetModal').classList.add('hidden');
+      renderPractice(); renderDrill(); resetExam(); updateProgressUI();
+    });
+
+    window.addEventListener('resize', () => { if (currentView === 'sim') drawCurveLab(); });
+    setTimeout(() => { if (!(window.MathJax && MathJax.typesetPromise)) document.getElementById('mjNotice').style.display = 'block'; }, 8000);
+
+    renderExamples();
+    renderDrill();
+    renderPractice();
+    renderVocab();
+    renderExam();
+    updateProgressUI();
+    switchView('video');
+  })();
+  </script>
+
+<script data-v21="1">
+(function() {
+  const LESSON_CODE = "Cuối Chương I";
+  const LESSON_TITLE = "Bài tập cuối Chương I (Trang 42–44)";
+  const DEFAULT_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbxHKrWBBTdDg7uj7tNDDTEWYQjMMsKSMvZd-sUUdC5Vez2ib8lNpxpHIdjaqDpDGEcPCA/exec";
+
+  const LESSON_VIDEOS = [{"title":"Video 1: Trắc nghiệm Đơn điệu & Cực trị (Câu 1.30 – 1.33)","url":"https://drive.google.com/file/d/1Vx9QKn8JUKpZ1buP0TMAIkYD1p9kWH0E/view"},{"title":"Trắc nghiệm GTLN–GTNN & Đường tiệm cận (Câu 1.34 – 1.37)","url":"https://drive.google.com/file/d/1Gt0YHlCIrkuo-tjIanozrWcwdfLRdyj2/view"},{"title":"Trắc nghiệm Đọc đồ thị hàm số (Câu 1.38 – 1.39)","url":"https://drive.google.com/file/d/19bINZFLVSB7yOGynY7FyePCqiFFTbISE/view"},{"title":"Tự luận – Chiều biến thiên & Cực trị (Bài 1.40a, b, c, d)","url":"https://drive.google.com/file/d/1Ron4R-xUpwrXnNkSbh3yBY1cBzHM6G4v/view"},{"title":"Tự luận – GTLN–GTNN & Tiệm cận (Bài 1.41 & 1.42)","url":"https://drive.google.com/file/d/1rR9XgvsZmVcmai1gQwGBV9ML8fuSWAPN/view"},{"title":"Tự luận – Khảo sát & Vẽ đồ thị hàm số (Bài 1.43a, b, c)","url":"https://drive.google.com/file/d/18Dn9yYJ38UuyBtZQGefWBNw58_F8LqVz/view"}];
+
+  const V21_META = {
+    sgk_id: "view-sgk",
+    theory_id: "view-theory",
+    keep_video_card: false,
+    vi_vid_title: "🎬 Video bài giảng: Ôn tập & Chữa Bài tập cuối Chương I",
+    en_vid_title: "🎬 Lecture Videos: Chapter I Review & Solutions",
+    en_h1: "Chapter I Review: Applications of Derivatives in Curve Sketching & Modeling",
+    en_goal: "Consolidate all Chapter I concepts through 17 textbook problems (1.30–1.46): monotonicity, extrema, global max/min, asymptotes, graph recognition, and real-world optimization.",
+    en_sgk: "<div class=\"glass-card\" style=\"padding:18px; margin-bottom:14px; border-radius:16px;\"><h3 style=\"margin:0 0 8px; font-size:16px; font-weight:800;\">PART A · MULTIPLE CHOICE (1.30–1.39 · PP. 42–43)</h3><p style=\"font-size:14px; line-height:1.65;\">Quick keys: 1.30 <b>B</b> · 1.31 <b>A</b> · 1.32 <b>D</b> · 1.33 <b>C</b> ($-\\frac{1}{2e}$) · 1.34 <b>B</b> ($e^3$) · 1.35 <b>B</b> ($y=2$) · 1.36 <b>D</b> ($y=x$) · 1.37 <b>D</b> · 1.38 <b>B</b> · 1.39 <b>D</b>.</p></div><div class=\"glass-card\" style=\"padding:18px; margin-bottom:14px; border-radius:16px;\"><h3 style=\"margin:0 0 8px; font-size:16px; font-weight:800;\">PART B · FREE RESPONSE &amp; APPLICATIONS (1.40–1.46 · PP. 43–44)</h3><p style=\"font-size:14px; line-height:1.65;\">• <b>1.44 (Converging Lens):</b> $q = g(p) = \\dfrac{fp}{p-f}$ ($p > f$); $\\lim_{p\\to+\\infty} q = f$, $\\lim_{p\\to f^+} q = +\\infty$.<br>• <b>1.45 (Population):</b> $N(t) = 100e^{0.012t}$, $N(7) \\approx 108.763$M, $N(12) \\approx 115.488$M, growth rate reaches $1.6$M/year around $2047$.<br>• <b>1.46 (Power Cable to Island):</b> $C(x) = 50\\sqrt{x^2+16} + 30(10-x)$ is minimized at $x = 3\\text{ km}$ with $C_{\\min} = 460$ million VND.</p></div>",
+    en_theory: "<div class=\"glass-card\" style=\"padding:18px; margin-bottom:14px; border-radius:16px;\"><h3 style=\"margin:0 0 8px; font-size:16px; font-weight:800;\">CHAPTER I MASTER SUMMARY</h3><p style=\"font-size:14px; line-height:1.65;\">• Monotonicity &amp; Extrema: sign changes of $f'(x)$ determine local max/min.<br>• Closed-Interval Max/Min: check continuity on $[a;b]$ first, then compare endpoints and interior critical points.<br>• Asymptotes: horizontal ($x\\to\\pm\\infty$), vertical ($x\\to x_0^\\pm$), oblique ($y=ax+b$).</p></div><div class=\"glass-card\" style=\"padding:18px; margin-bottom:14px; border-radius:16px;\"><h3 style=\"margin:0 0 8px; font-size:16px; font-weight:800; color:#e11d48;\">⚠️ TOP EXAM PITFALLS</h3><p style=\"font-size:14px; line-height:1.65;\">1. Confusing $f'(x)\\ge 0$ everywhere with strict monotonicity without checking isolated zeros.<br>2. Assuming a double vertical bar in the variation table automatically means a vertical asymptote (verify infinite one-sided limits!).<br>3. Forgetting to test $x=0$ when matching rational graphs to figures.</p></div>"
+  };
+
+  const V21_PHRASES = [
+    ["Phòng thí nghiệm Đồ thị & Bài toán Thực tiễn Cuối Chương I", "Chapter I Graph & Real-World Optimization Lab"],
+    ["Đề Ôn Tập Cuối Chương I (3 phần GDPT 2018 · 10 điểm)", "Chapter I Review Test (3 Parts · 10 Points)"],
+    ["Phần I: 6 câu TN (3,0đ) · Phần II: 2 câu Đúng/Sai (4,0đ) · Phần III: 4 câu Trả lời ngắn (3,0đ).", "Part I: 6 Multiple Choice (3.0 pts) · Part II: 2 True/False (4.0 pts) · Part III: 4 Short Answer (3.0 pts)."],
+    ["Luyện phản xạ nhanh (Tổng hợp Chương I)", "Rapid Reflex Drill (Chapter I Synthesis)"],
+    ["3 Nhiệm vụ khám phá trực quan (Tự động chấm)", "3 Interactive Exploration Missions (Auto-Graded)"],
+    ["TOÁN 12 TẬP 1 · KNTT", "GRADE 12 MATH VOL. 1 · KNTT"],
+    ["BÀI TẬP CUỐI CHƯƠNG I · TRANG 42–44", "CHAPTER I REVIEW · PP. 42–44"],
+    ["Toán 12 · Chương I · Ôn tập cuối chương", "Grade 12 Math · Ch. I · Review"],
+    ["HỌC & KHÁM PHÁ", "LEARN & EXPLORE"],
+    ["RÈN KĨ NĂNG", "SKILL BUILDER"],
+    ["ĐÁNH GIÁ", "ASSESSMENT"],
+    ["Tiến độ tự học", "Learning Progress"],
+    ["Video bài giảng", "Lecture Video"],
+    ["Nội dung SGK", "Textbook Content"],
+    ["Tóm tắt & Bẫy thi", "Summary & Traps"],
+    ["Mô phỏng & Nhiệm vụ", "Interactive Lab & Missions"],
+    ["Ví dụ (Gợi ý từng bước)", "Worked Examples (Hints)"],
+    ["Luyện phản xạ nhanh", "Rapid Reflex Drill"],
+    ["Bài tập rèn luyện", "Practice Problems"],
+    ["Từ vựng VI–EN", "Vocabulary VI–EN"],
+    ["Đề ôn tập 25 phút", "25-Min Review Test"],
+    ["Xuất phiếu PDF (A4)", "Export A4 PDF Sheet"],
+    ["Đặt lại tiến độ học", "Reset Learning Progress"],
+    ["Nộp bài & Chấm điểm", "Submit & Grade"],
+    ["← Trước", "← Prev"],
+    ["Tiếp theo →", "Next →"],
+    ["☀️ Sáng", "☀️ Light"],
+    ["🌙 Tối", "🌙 Dark"],
+    ["Thi thật", "Exam Mode"],
+    ["Chấm từng câu", "Instant Check"],
+    ["Bắt đầu", "Start"],
+    ["Tạm dừng", "Pause"],
+    ["Tiếp tục", "Resume"],
+    ["Làm lại", "Reset"],
+    ["Đúng", "True"],
+    ["Sai", "False"],
+    ["Sinh câu mới →", "New Question →"],
+    ["Thông tin nộp bài:", "Student Submission Info:"],
+    ["Họ và tên học sinh...", "Student full name..."],
+    ["Lớp (VD: 12A1)", "Class (e.g. 12A1)"],
+    ["Link Sheets (GV)", "Sheets Link (Teacher)"],
+    ["Lưu link", "Save Link"],
+    ["Gửi thử 1 dòng", "Send Test Row"]
+  ];
+
+  const V21_DOWNLOAD_NAME = "index.html";
+
+  let v21Lang = 'vi';
+  let v21Videos = LESSON_VIDEOS.slice();
+  let v21ActiveIdx = v21Videos.length > 0 ? 0 : -1;
+  let v21Translating = false;
+  const V21_ORIG_HEAD = document.head.innerHTML;
+  const V21_ORIG_BODY = document.body.innerHTML;
+
+  function g(id) { return document.getElementById(id); }
+
+  function v21Typeset(el) {
+    try {
+      if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+        window.MathJax.typesetPromise(el ? [el] : undefined).catch(() => {});
+      }
+    } catch (e) {}
+  }
+
+  document.addEventListener('click', (e) => {
+    const enBtn = e.target.closest('[data-tts-en]');
+    if (!enBtn) return;
+    const card = enBtn.closest('.vocab-card');
+    const enTerm = card ? card.querySelector('.vocab-en') : null;
+    if (enTerm && 'speechSynthesis' in window) {
+      e.stopImmediatePropagation();
+      try {
+        window.speechSynthesis.cancel();
+        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+      } catch (err) {}
+      const u = new SpeechSynthesisUtterance(enTerm.textContent.trim());
+      u.lang = 'en-US'; u.volume = 1.0; u.rate = 0.92;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const match = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+      if (match) u.voice = match;
+      window.speechSynthesis.speak(u);
+    }
+  }, true);
+
+  function getActiveWebhookUrl() {
+    try {
+      const saved = localStorage.getItem('toan12_c1_ontap_webhook_url');
+      if (saved && saved.trim()) return saved.trim();
+    } catch (e) {}
+    return DEFAULT_WEBHOOK_URL;
+  }
+
+  function setWebhookStatus(msg, isOk) {
+    const el = g('webhookStatusMsg');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.remove('hidden');
+    el.style.background = isOk ? 'var(--emerald-bg)' : 'var(--rose-bg)';
+    el.style.color = isOk ? 'var(--emerald-300)' : 'var(--rose-300)';
+    el.style.border = isOk ? '1px solid var(--emerald-bd)' : '1px solid var(--rose-bd)';
+  }
+
+  function refreshWebhookBadge() {
+    const url = getActiveWebhookUrl();
+    const badge = g('webhookBadge');
+    const inp = g('webhookUrlInput');
+    if (inp && !inp.value) inp.value = url;
+    if (!badge) return;
+    if (url) {
+      badge.textContent = v21Lang === 'en' ? '✅ Sheets Connected' : '✅ Đã kết nối Sheets';
+      badge.style.background = 'var(--emerald-bg)';
+      badge.style.color = 'var(--emerald-300)';
+      badge.style.borderColor = 'var(--emerald-bd)';
+    } else {
+      badge.textContent = v21Lang === 'en' ? 'No Sheets Link' : 'Chưa gắn link Sheets';
+      badge.style.background = 'var(--orange-bg)';
+      badge.style.color = 'var(--orange-600)';
+      badge.style.borderColor = 'var(--orange-bd)';
+    }
+  }
+
+  function sendPayloadToSheets(payload, isTest) {
+    const url = getActiveWebhookUrl();
+    if (!url) {
+      setWebhookStatus('⚠️ Chưa có link Google Apps Script. Hãy bấm "⚙️ Link Sheets (GV)" để dán link.', false);
+      return;
+    }
+    setWebhookStatus(isTest ? '⏳ Đang gửi thử 1 dòng dữ liệu về Google Sheets...' : '⏳ Đang gửi kết quả bài làm về Google Sheets...', true);
+    fetch(url, {
+      method: 'POST', mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    })
+    .then(() => {
+      setWebhookStatus(
+        isTest
+          ? '✅ Đã gửi dòng kiểm tra thành công! Hãy mở Google Sheets của bạn để kiểm tra.'
+          : `✅ Đã nộp điểm của ${payload.studentName} (${payload.studentClass}) về Google Sheets thành công!`,
+        true
+      );
+    })
+    .catch((err) => {
+      setWebhookStatus('❌ Lỗi kết nối mạng khi gửi về Google Sheets: ' + (err && err.message ? err.message : 'Vui lòng thử lại.'), false);
+    });
+  }
+
+  function initSheetsWebhookUI() {
+    try {
+      const sName = localStorage.getItem('toan12_c1_ontap_stu_name') || '';
+      const sClass = localStorage.getItem('toan12_c1_ontap_stu_class') || '';
+      if (g('stuNameInput')) g('stuNameInput').value = sName;
+      if (g('stuClassInput')) g('stuClassInput').value = sClass;
+    } catch (e) {}
+
+    if (g('stuNameInput')) g('stuNameInput').addEventListener('input', e => {
+      try { localStorage.setItem('toan12_c1_ontap_stu_name', e.target.value); } catch (err) {}
+    });
+    if (g('stuClassInput')) g('stuClassInput').addEventListener('input', e => {
+      try { localStorage.setItem('toan12_c1_ontap_stu_class', e.target.value); } catch (err) {}
+    });
+
+    const toggleBtn = g('btnToggleWebhookCfg');
+    const cfgPanel = g('webhookCfgPanel');
+    if (toggleBtn && cfgPanel) toggleBtn.addEventListener('click', () => cfgPanel.classList.toggle('hidden'));
+
+    const saveBtn = g('btnSaveWebhookUrl');
+    if (saveBtn) saveBtn.addEventListener('click', () => {
+      const val = (g('webhookUrlInput') ? g('webhookUrlInput').value : '').trim();
+      try {
+        if (val) localStorage.setItem('toan12_c1_ontap_webhook_url', val);
+        else localStorage.removeItem('toan12_c1_ontap_webhook_url');
+      } catch (e) {}
+      refreshWebhookBadge();
+      setWebhookStatus(val ? '✅ Đã lưu link Apps Script! Bấm "💾 Tải file index.html (Gắn cứng Video & Script)" ở tab Video để lưu vĩnh viễn.' : '⚠️ Đã xóa link tùy chỉnh.', true);
+    });
+
+    const testBtn = g('btnTestWebhook');
+    if (testBtn) testBtn.addEventListener('click', () => {
+      sendPayloadToSheets({
+        lessonCode: LESSON_CODE, lessonTitle: LESSON_TITLE,
+        studentName: (g('stuNameInput') && g('stuNameInput').value.trim()) || 'Học sinh Test',
+        studentClass: (g('stuClassInput') && g('stuClassInput').value.trim()) || '12A1',
+        score: '10.00', detail: 'Dòng kiểm tra kết nối từ Pro LMS v2.1',
+        timestamp: new Date().toLocaleString('vi-VN')
+      }, true);
+    });
+
+    const submitBtn = g('btnSubmitExam');
+    if (submitBtn) submitBtn.addEventListener('click', (e) => {
+      const nameInp = g('stuNameInput'), classInp = g('stuClassInput');
+      const stuName = nameInp ? nameInp.value.trim() : '';
+      const stuClass = classInp ? classInp.value.trim() : '';
+      if (!stuName || !stuClass) {
+        e.stopImmediatePropagation();
+        setWebhookStatus('⚠️ Vui lòng nhập đầy đủ Họ và tên + Lớp của học sinh trước khi nộp bài!', false);
+        if (!stuName && nameInp) nameInp.focus(); else if (classInp) classInp.focus();
+        return;
+      }
+      setTimeout(() => {
+        const banner = g('scoreBanner');
+        const summaryTxt = banner ? banner.innerText.replace(/\s+/g, ' ').trim() : '';
+        const scoreMatch = summaryTxt.match(/(\d+[,.]\d+)\s*\/\s*10/);
+        const scoreVal = scoreMatch ? scoreMatch[1].replace(',', '.') : '';
+        sendPayloadToSheets({
+          lessonCode: LESSON_CODE, lessonTitle: LESSON_TITLE,
+          studentName: stuName, studentClass: stuClass,
+          score: scoreVal, detail: summaryTxt,
+          progress: g('progPercent') ? g('progPercent').textContent : '',
+          timestamp: new Date().toLocaleString('vi-VN')
+        }, false);
+      }, 120);
+    }, true);
+
+    refreshWebhookBadge();
+  }
+
+  const sgkEl = g(V21_META.sgk_id);
+  const theoryEl = g(V21_META.theory_id);
+  const h1El = document.querySelector('h1');
+  const goalEl = document.querySelector('.lesson-hero p');
+
+  function setupDualPane(parentEl, enHtml, startIdx, paneIdPrefix) {
+    if (!parentEl || !enHtml) return null;
+    const viPane = document.createElement('div');
+    viPane.id = paneIdPrefix + 'ViPane';
+    viPane.className = 'v21-vi-pane';
+    const kids = Array.from(parentEl.children);
+    for (let i = startIdx; i < kids.length; i++) viPane.appendChild(kids[i]);
+    const enPane = document.createElement('div');
+    enPane.id = paneIdPrefix + 'EnPane';
+    enPane.className = 'v21-en-pane';
+    enPane.style.display = 'none';
+    enPane.innerHTML = enHtml;
+    parentEl.appendChild(viPane);
+    parentEl.appendChild(enPane);
+    return { viPane, enPane, typesetDone: false };
+  }
+
+  const sgkDual = setupDualPane(sgkEl, V21_META.en_sgk, 0, 'v21Sgk');
+  const theoryDual = setupDualPane(theoryEl, V21_META.en_theory, 0, 'v21Theory');
+  const viH1Snap = h1El ? h1El.innerHTML : '';
+  const viGoalSnap = goalEl ? goalEl.innerHTML : '';
+
+  function parseVideoSource(raw) {
+    if (!raw) return null;
+    let s = String(raw).trim();
+    const iframeSrc = s.match(/src=["']([^"']+)["']/i);
+    if (iframeSrc) s = iframeSrc[1].trim();
+    if (/^[A-Za-z0-9_-]{11}$/.test(s)) {
+      return { kind: 'yt', id: s, cleanUrl: 'https://youtu.be/' + s, embed: 'https://www.youtube-nocookie.com/embed/' + s + '?rel=0' };
+    }
+    const ytMatch = s.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:embed\/|shorts\/|live\/|v\/|watch\?(?:[^#&]*&)?v=))([A-Za-z0-9_-]{11})/i);
+    if (ytMatch) {
+      const id = ytMatch[1];
+      return { kind: 'yt', id: id, cleanUrl: 'https://youtu.be/' + id, embed: 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0' };
+    }
+    const gdMatch = s.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([A-Za-z0-9_-]{15,})/i);
+    if (gdMatch) {
+      const id = gdMatch[1];
+      return { kind: 'gd', id: id, cleanUrl: 'https://drive.google.com/file/d/' + id + '/view', embed: 'https://drive.google.com/file/d/' + id + '/preview' };
+    }
+    if (/^https?:\/\/.+\.(mp4|webm|ogg)(\?.*)?$/i.test(s)) {
+      return { kind: 'mp4', id: s, cleanUrl: s, embed: s };
+    }
+    return null;
+  }
+
+  function renderV21Video() {
+    const isEn = (v21Lang === 'en');
+    const vt = g('videoTitleEl'); if (vt) vt.textContent = isEn ? V21_META.en_vid_title : V21_META.vi_vid_title;
+    const vs = g('videoSubEl'); if (vs) vs.textContent = isEn
+      ? 'Paste YouTube, Shorts, Live, Google Drive, or MP4 links and configure your Google Apps Script URL in the Exam tab, then click Export to bake both for GitHub/Vercel.'
+      : 'Dán thủ công link YouTube, Shorts, Live, Google Drive hoặc MP4 và cấu hình Link Google Apps Script ở mục Đề ôn tập, rồi bấm nút Tải file để gắn cứng cả hai đưa lên GitHub / Vercel.';
+    const exBtn = g('btnExportHtmlWithVideo'); if (exBtn) exBtn.textContent = isEn ? '💾 Download index.html (Bake Video & Script)' : '💾 Tải file index.html (Gắn cứng Video & Script)';
+    const ph = g('vidPanelHead'); if (ph) ph.textContent = (isEn ? '📺 Lesson Video Playlist' : '📺 Danh sách Video bài giảng') + ' (' + v21Videos.length + ')';
+    const it = g('inpVidTitle'); if (it) it.placeholder = isEn ? 'Video title (e.g., Part 1 – MCQs 1.30–1.39)' : 'Tên video (vd: Phần 1 – Chữa trắc nghiệm 1.30–1.39)';
+    const iu = g('inpVidUrl'); if (iu) iu.placeholder = isEn ? 'Paste YouTube, Shorts, Live, Drive, or MP4 link...' : 'Dán link YouTube, Shorts, Live, Google Drive hoặc MP4...';
+    const ab = g('btnAddVideo'); if (ab) ab.textContent = isEn ? '➕ Add Video' : '➕ Thêm video';
+
+    const stage = g('videoStage');
+    if (stage) {
+      if (v21Videos.length > 0 && v21ActiveIdx >= 0 && v21ActiveIdx < v21Videos.length) {
+        const cur = v21Videos[v21ActiveIdx];
+        const parsed = parseVideoSource(cur.url);
+        if (parsed) {
+          if (parsed.kind === 'mp4') {
+            stage.innerHTML = '<video src="' + parsed.embed.replace(/"/g, '&quot;') + '" controls playsinline style="width:100%;height:100%;background:#000;"></video>';
+          } else {
+            stage.innerHTML = '<iframe src="' + parsed.embed + '" title="' + cur.title.replace(/"/g, '&quot;') + '" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+          }
+        }
+      } else {
+        stage.innerHTML = '<div class="v21-placeholder-ico">▶</div><div style="font-size:15px;font-weight:800;margin-bottom:4px;">' + (isEn ? 'No videos embedded yet' : 'Chưa có video nào được nhúng') + '</div><div style="font-size:12.5px;color:#cbd5e1;max-width:440px;">' + (isEn ? 'Enter an optional title and paste a YouTube/Drive/MP4 link on the right, then click “➕ Add Video”.' : 'Nhập tên phần (tuỳ chọn) và dán link YouTube/Drive/MP4 vào khung bên phải, rồi bấm “➕ Thêm video” để nhúng bài giảng.') + '</div>';
+      }
+    }
+
+    const list = g('videoPlaylist');
+    if (!list) return;
+    if (v21Videos.length === 0) {
+      list.innerHTML = '<div style="font-size:12px;opacity:0.7;text-align:center;padding:10px 4px;">' + (isEn ? 'No videos in the playlist yet.' : 'Chưa có video nào trong danh sách.') + '</div>';
+    } else {
+      list.innerHTML = v21Videos.map((v, idx) =>
+        '<div class="vid-item ' + (idx === v21ActiveIdx ? 'active' : '') + '" data-vidx="' + idx + '">' +
+        '<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + (idx === v21ActiveIdx ? '▶ ' : '') + (idx + 1) + '. ' + v.title.replace(/</g, '&lt;') + '</span>' +
+        '<button type="button" class="vid-del" data-vdel="' + idx + '" title="Remove">✕</button></div>'
+      ).join('');
+      list.querySelectorAll('.vid-item').forEach(el => el.addEventListener('click', e => {
+        if (e.target.closest('.vid-del')) return;
+        v21ActiveIdx = Number(el.dataset.vidx);
+        renderV21Video();
+      }));
+      list.querySelectorAll('.vid-del').forEach(btn => btn.addEventListener('click', e => {
+        e.stopPropagation();
+        const idx = Number(btn.dataset.vdel);
+        v21Videos.splice(idx, 1);
+        if (v21Videos.length === 0) v21ActiveIdx = -1;
+        else if (v21ActiveIdx >= v21Videos.length) v21ActiveIdx = v21Videos.length - 1;
+        renderV21Video();
+      }));
+    }
+  }
+
+  function handleAddVideo() {
+    const inp = g('inpVidUrl'); if (!inp) return;
+    const urlVal = (inp.value || '').trim();
+    const errEl = g('videoErrMsg');
+    if (!urlVal) {
+      if (errEl) errEl.textContent = v21Lang === 'en' ? 'Please paste a link above first.' : 'Hãy dán link YouTube, Google Drive hoặc MP4 vào ô phía trên.';
+      inp.focus(); return;
+    }
+    const parsed = parseVideoSource(urlVal);
+    if (!parsed) {
+      if (errEl) errEl.textContent = v21Lang === 'en' ? 'Unsupported link format.' : 'Link chưa đúng định dạng YouTube, Google Drive hoặc MP4.';
+      return;
+    }
+    if (errEl) errEl.textContent = '';
+    const rawTitle = (g('inpVidTitle') ? g('inpVidTitle').value : '').trim();
+    const title = rawTitle || ((v21Lang === 'en' ? 'Lecture Video #' : 'Video bài giảng #') + (v21Videos.length + 1));
+    v21Videos.push({ title: title, url: parsed.cleanUrl });
+    v21ActiveIdx = v21Videos.length - 1;
+    if (g('inpVidTitle')) g('inpVidTitle').value = '';
+    inp.value = '';
+    renderV21Video();
+  }
+
+  const addBtn = g('btnAddVideo'); if (addBtn) addBtn.addEventListener('click', handleAddVideo);
+  const urlInp = g('inpVidUrl'); if (urlInp) urlInp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); handleAddVideo(); } });
+  const ttlInp = g('inpVidTitle'); if (ttlInp) ttlInp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); handleAddVideo(); } });
+
+  const expBtn = g('btnExportHtmlWithVideo');
+  if (expBtn) expBtn.addEventListener('click', () => {
+    const serializedVideos = JSON.stringify(v21Videos);
+    const activeWebhook = getActiveWebhookUrl();
+    const serializedWebhook = JSON.stringify(activeWebhook);
+
+    const stripInjected = (s) => String(s || '').replace(
+      new RegExp('<scr' + 'ipt[^>]*data-bard-client-injected[^>]*>[\\s\\S]*?<\\/' + 'script>', 'gi'),
+      ''
+    );
+
+    const cleanHead = stripInjected(V21_ORIG_HEAD);
+    let updatedBody = stripInjected(V21_ORIG_BODY)
+      .replace(/const LESSON_VIDEOS\s*=\s*\[[\s\S]*?\];/, 'const LESSON_VIDEOS = ' + serializedVideos + ';')
+      .replace(/const DEFAULT_WEBHOOK_URL\s*=\s*["'][^"']*["'];/, 'const DEFAULT_WEBHOOK_URL = ' + serializedWebhook + ';');
+
+    const fullDoc = '<!DOCTYPE html>\n<html lang="' + v21Lang + '">\n<head>' + cleanHead + '<\/head>\n<body>' + updatedBody + '<\/body>\n<\/html>';
+    const blob = new Blob([fullDoc], { type: 'text/html;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = V21_DOWNLOAD_NAME;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  });
+
+  function v21TranslateStr(s) {
+    let out = s;
+    for (let i = 0; i < V21_PHRASES.length; i++) {
+      const p = V21_PHRASES[i];
+      if (out.indexOf(p[0]) !== -1) out = out.split(p[0]).join(p[1]);
+    }
+    return out;
+  }
+
+  function v21WalkNodes(root, toEn) {
+    if (!root) return;
+    const skipSel = [
+      'script', 'style', 'code', 'mjx-container', '.topbar-lang',
+      '.vocab-en', '.vocab-ipa', '.vocab-vi', '.vocab-def',
+      '#videoTitleEl', '#videoSubEl', '#vidPanelHead', '#videoPlaylist', '#videoErrMsg',
+      '.v21-vi-pane', '.v21-en-pane'
+    ].filter(Boolean).join(', ');
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        const p = n.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        if (p.closest(skipSel)) return NodeFilter.FILTER_REJECT;
+        if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const nodes = [];
+    let cur;
+    while ((cur = walker.nextNode())) nodes.push(cur);
+    for (let i = 0; i < nodes.length; i++) {
+      const n = nodes[i];
+      if (n._v21Vi === undefined) n._v21Vi = n.nodeValue;
+      n.nodeValue = toEn ? v21TranslateStr(n._v21Vi) : n._v21Vi;
+    }
+  }
+
+  function v21ApplyLang(newLang) {
+    v21Translating = true;
+    try {
+      v21Lang = (newLang === 'en') ? 'en' : 'vi';
+      try { localStorage.setItem('toan12_c1_ontap_pref_lang', v21Lang); } catch (e) {}
+      document.documentElement.lang = v21Lang;
+      const isEn = (v21Lang === 'en');
+      if (g('btnVI')) g('btnVI').classList.toggle('active', !isEn);
+      if (g('btnEN')) g('btnEN').classList.toggle('active', isEn);
+
+      if (h1El && V21_META.en_h1) h1El.innerHTML = isEn ? V21_META.en_h1 : viH1Snap;
+      if (goalEl && V21_META.en_goal) goalEl.innerHTML = isEn ? V21_META.en_goal : viGoalSnap;
+      if (sgkDual) {
+        sgkDual.viPane.style.display = isEn ? 'none' : '';
+        sgkDual.enPane.style.display = isEn ? '' : 'none';
+        if (isEn && !sgkDual.typesetDone) { sgkDual.typesetDone = true; v21Typeset(sgkDual.enPane); }
+      }
+      if (theoryDual) {
+        theoryDual.viPane.style.display = isEn ? 'none' : '';
+        theoryDual.enPane.style.display = isEn ? '' : 'none';
+        if (isEn && !theoryDual.typesetDone) { theoryDual.typesetDone = true; v21Typeset(theoryDual.enPane); }
+      }
+      if (goalEl) v21Typeset(goalEl);
+
+      renderV21Video();
+      refreshWebhookBadge();
+      v21WalkNodes(document.body, isEn);
+      document.querySelectorAll('input[placeholder]').forEach(inp => {
+        if (inp.id === 'inpVidTitle' || inp.id === 'inpVidUrl' || inp.id === 'webhookUrlInput') return;
+        if (inp.dataset.v21Ph === undefined) inp.dataset.v21Ph = inp.placeholder;
+        inp.placeholder = isEn ? v21TranslateStr(inp.dataset.v21Ph) : inp.dataset.v21Ph;
+      });
+    } finally {
+      v21Translating = false;
+    }
+  }
+
+  ['btnVI', 'btnEN'].forEach(id => {
+    const el = g(id);
+    if (!el || !el.parentNode) return;
+    const clone = el.cloneNode(true);
+    el.parentNode.replaceChild(clone, el);
+    clone.addEventListener('click', () => v21ApplyLang(id === 'btnEN' ? 'en' : 'vi'));
+  });
+
+  const v21Obs = new MutationObserver(muts => {
+    if (v21Translating || v21Lang !== 'en') return;
+    v21Translating = true;
+    try {
+      muts.forEach(m => {
+        m.addedNodes.forEach(n => {
+          if (n.nodeType === 1 && !n.closest('mjx-container')) v21WalkNodes(n, true);
+        });
+      });
+    } finally {
+      v21Translating = false;
+    }
+  });
+  v21Obs.observe(document.body, { childList: true, subtree: true });
+
+  initSheetsWebhookUI();
+  renderV21Video();
+  try {
+    const saved = localStorage.getItem('toan12_c1_ontap_pref_lang');
+    if (saved === 'en') v21ApplyLang('en');
+  } catch (e) {}
+})();
+</script></body>
+</html>
